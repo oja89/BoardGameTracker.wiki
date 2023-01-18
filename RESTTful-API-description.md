@@ -137,7 +137,7 @@ The purpose of this task is to get more familiar with what an API is. This will 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Clone the repo and wiki, setup gh cli and git bash on own PC|Markus|2h| 
 |||| 
 |||| 
 |||| 
