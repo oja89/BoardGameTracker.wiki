@@ -19,6 +19,26 @@ This chapter must provide a good overview of the Web API that your group is goin
 <li>Describe how the API would be used as part of a larger architecture</li>
 </ol>
 </bloquote>
+Lyhyesti alustavaa ideaa, muokataan paremmaksi:
+
+A web API to save, compare and visualize statistics and results from board games.
+User should be able to input their game stats directly via web API or through a Telegram bot.
+Main focus is game "Terraforming Mars", but this "system" should be flexible enough to input games like "Carcassonne" or "Chess".
+
+Resources:
+Players - list of players whose stats have been saved. Nick should be unique.
+Points - Results of the games (how many points has the player at the end of game)
+"Corporation" *change name - in TM the player uses different corporations, these should be tracked too so end user can see if some corporation is op. In chess white or black?Expansions - Carcassonne and Terraforming Mars have different expansions. There should be possibility to select multiple choices, in case of TM: Corporate Era, Prelude, Venus Next, Colonies, Turmoil
+"Map" - Terraforming Mars has (officially) Tharsis, Hellas and Elysium (+unofficial)
+Date - At least the date of the game, maybe time too?
+Length - Duration of the game
+"Generations" - The number of generations in the game (Terraforming Mars), turns in other games?
+Starting player - player who started the game?
+
+**Match** - a match has a date, players, their placing (1st, 2nd...) and their points (should be shown in case of a tie in points)
+
+
+
 
 </details>
 
