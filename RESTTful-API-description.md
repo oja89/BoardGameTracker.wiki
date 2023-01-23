@@ -201,6 +201,11 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 :pencil2: 
 
+Similar:
+https://www.bgstatsapp.com/
+
+
+
 Stuff done already on PWP:
 
 Kyykkä https://github.com/hyvonhan/Kyykka-Data-API 
