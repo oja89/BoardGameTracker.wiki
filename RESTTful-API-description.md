@@ -71,7 +71,7 @@ BoardGameTracker gives users a convenient way of storing statistics for their of
 
 A web API to save, compare and visualize statistics and results from board games.
 User should be able to input their game stats directly via web API or through a Telegram bot.
-Main focus is game "Terraforming Mars", but this "system" should be flexible enough to input games like "Carcassonne" or "Chess".
+Main focus is game "Terraforming Mars", but this "system" should be flexible enough to input games like "Carcassonne", "Chess" or even "Counter-Strike: Global Offensive".
 
 
 ---
