@@ -3,7 +3,5 @@
 |**Group Number**|     |                        
 |**BoardGameStatTracker** |    |                       
 |Markus Oja|         |                 
-|Riina Annunen|         |                
-|Author 3 name|         |                   
-|Author 4 name|         |                               
+|Riina Annunen|         |                                         
 |Evaluation mode |      |                   
