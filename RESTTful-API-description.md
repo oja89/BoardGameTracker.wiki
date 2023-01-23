@@ -62,16 +62,15 @@ A really short version of an overview for the RESTful Web API could be:
 
 :pencil2: 
 
-BoardGameTracker gives users a convenient way of storing statistics for their offline games. The scores can be added via different methods (Web, Telegram-bot) and statistics can be viewed through web service. The API is flexible, so that it can be used for different types of games.
+BoardGameTracker gives users a convenient way to save, compare and visualize statistics and results for their offline or online games. 
 
+The scores can be added via different methods (Web, Telegram-bot) and statistics can be viewed through web service. 
 
+The API is flexible, so that it can be used for different types of games.
 
+For example: CS:GO, Kyykkä, Terraforming Mars, Carcassonne
 
-*Lyhyesti alustavaa ideaa, muokataan paremmaksi:*
-
-A web API to save, compare and visualize statistics and results from board games.
-User should be able to input their game stats directly via web API or through a Telegram bot.
-Main focus is game "Terraforming Mars", but this "system" should be flexible enough to input games like "Carcassonne", "Chess" or even "Counter-Strike: Global Offensive".
+User is able to input their game stats directly via web API or through a Telegram bot.
 
 
 ---
@@ -104,7 +103,9 @@ This section is important because it outlines the concepts that you will later i
 :pencil2:
 Alustavaa:
 
-API allows users to input game results. The main resource used is a "Match". Every match has a date, game, one or more players, and the finishing order of players. 
+API allows users to input game results. The main concept used is a "Match". 
+
+Every match has a date, game, one or more players, and the finishing order of players. 
 
 The main focus is Terraforming Mars, so more fields are needed:
 Board
@@ -115,7 +116,11 @@ Generations
 (Length)
 (Starting player)
 
-User can check the statistics for matches, and find answers to questions like:
+However, as we aim to make the API flexible, these names should be more general so the fit to other games as well.
+
+
+
+User are able check the statistics for matches, and find answers to questions like:
 When have I last won?
 Which corporation has the highest win%?
 How many generations on average does the game last with 3 players?
@@ -173,11 +178,11 @@ Describe at least two clients or services that could use your Web API. You must 
 
 :pencil2: 
 
-# Telegram-bot for inputting data
+### Telegram-bot for inputting data
 
 A bot that can be used for inputting data from games. Select game, add players, select additional options.
 
-# Website for stats
+### Website for stats
 
 Web interface where users can check through the data and look at statistics and previous matches.
 
