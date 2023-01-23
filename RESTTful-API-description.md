@@ -120,6 +120,11 @@ When have I last won?
 Which corporation has the highest win%?
 How many generations on average does the game last with 3 players?
 
+
+Diagram [Drawio xml-link](https://github.com/oja89/BoardGameTracker/blob/master/Diagrams/BaseDesign.drawio)
+
+^^ save that as png too and link here
+
 ---------------
 
 Resources:
