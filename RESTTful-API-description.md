@@ -146,7 +146,21 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 
 
-:pencil2: *Write your text here*
+:pencil2: 
+
+Stuff done already on PWP:
+Kyykkä https://github.com/hyvonhan/Kyykka-Data-API 
+GameScores (squash) https://github.com/jolammi/GameScoresAPI/wiki/RESTTful-API-description
+
+Not for boardgames, but some onlinestuff:
+Amazon leaderboard stuff: https://developer.amazon.com/docs/leaderboardsandtournaments/game-api-ref.html
+Google Play leaderboard: https://developers.google.com/games/services/web/api/scores/get
+
+
+More related to boardgames, but not directly on this purpose:
+ api for listing games from BoardGameGeek: https://github.com/crustymonkey/py-bgg
+
+
 
 ---
 
@@ -155,7 +169,7 @@ The purpose of this task is to get more familiar with what an API is. This will 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Clone the repo and wiki, setup gh cli and git bash on own PC|Markus|2h| 
-|||| 
-|||| 
+|Write down concept of the project for other members|Markus|1h| 
+|Find related works|Markus|1h| 
 |||| 
 |||| 
