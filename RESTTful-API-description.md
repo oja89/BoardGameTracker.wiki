@@ -60,31 +60,19 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
-:pencil2: *Write your description here*
-Lyhyesti alustavaa ideaa, muokataan paremmaksi:
+:pencil2: 
+
+BoardGameTracker gives users a convenient way of storing statistics for their offline games. The scores can be added via different methods (Web, Telegram-bot) and statistics can be viewed through web service. The API is flexible, so that it can be used for different types of games.
+
+
+
+
+*Lyhyesti alustavaa ideaa, muokataan paremmaksi:*
 
 A web API to save, compare and visualize statistics and results from board games.
 User should be able to input their game stats directly via web API or through a Telegram bot.
 Main focus is game "Terraforming Mars", but this "system" should be flexible enough to input games like "Carcassonne" or "Chess".
 
-Resources:
-Players - list of players whose stats have been saved. Nick should be unique.
-
-Points - Results of the games (how many points has the player at the end of game)
-
-"Corporation" *change name - in TM the player uses different corporations, these should be tracked too so end user can see if some corporation is op. In chess white or black?Expansions - Carcassonne and Terraforming Mars have different expansions. There should be possibility to select multiple choices, in case of TM: Corporate Era, Prelude, Venus Next, Colonies, Turmoil
-
-"Map" - Terraforming Mars has (officially) Tharsis, Hellas and Elysium (+unofficial)
-
-Date - At least the date of the game, maybe time too?
-
-Length - Duration of the game
-
-"Generations" - The number of generations in the game (Terraforming Mars), turns in other games?
-
-Starting player - player who started the game?
-
-**Match** - a match has a date, players, their placing (1st, 2nd...) and their points (should be shown in case of a tie in points)
 
 ---
 
@@ -113,7 +101,52 @@ This section is important because it outlines the concepts that you will later i
 
 ---
 
-:pencil2: *Write your text here and draw the diagram*
+:pencil2:
+Alustavaa:
+
+API allows users to input game results. The main resource used is a "Match". Every match has a date, game, one or more players, and the finishing order of players. 
+
+The main focus is Terraforming Mars, so more fields are needed:
+Board
+Corporation
+Expansions
+Victory points
+Generations
+(Length)
+(Starting player)
+
+User can check the statistics for matches, and find answers to questions like:
+When have I last won?
+Which corporation has the highest win%?
+How many generations on average does the game last with 3 players?
+
+---------------
+
+Resources:
+Main resource:
+**Match** - a match has a date, players, their placing (1st, 2nd...) and their points (should be shown in case of a tie in points)
+
+Stuff needed:
+Game* - Which game is played (selection of the game has effect on extra questions: expansions, corporations, generations)
+
+Players - list of players whose stats have been saved. Nick should be unique.
+
+Points - Results of the games (how many points has the player at the end of game)
+
+"Corporation" *change name - in TM the player uses different corporations, these should be tracked too so end user can see if some corporation is op. In chess white or black?
+
+Expansions - Carcassonne and Terraforming Mars have different expansions. There should be possibility to select multiple choices, in case of TM: Corporate Era, Prelude, Venus Next, Colonies, Turmoil
+
+"Board" - Terraforming Mars has (officially) Tharsis, Hellas and Elysium (+unofficial)
+
+Date - At least the date of the game, maybe time too?
+
+"Generations" - Turns? How long was the game (not time, but the rounds)
+
+Length - Duration of the game (time)
+
+Starting player - player who started the game?
+
 
 ---
 
@@ -131,7 +164,15 @@ Describe at least two clients or services that could use your Web API. You must 
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: 
+
+# Telegram-bot for inputting data
+
+A bot that can be used for inputting data from games. Select game, add players, select additional options.
+
+# Website for stats
+
+Web interface where users can check through the data and look at statistics and previous matches.
 
 
 
