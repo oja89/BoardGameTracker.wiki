@@ -125,10 +125,18 @@ When have I last won?
 Which corporation has the highest win%?
 How many generations on average does the game last with 3 players?
 
+General:
+XML -link Drawio [Drawio xml-link](https://github.com/oja89/BoardGameTracker/blob/master/Diagrams/Resource-diagram.drawio)
 
+URL -link Drawio [Dravio url](https://app.diagrams.net/#Hoja89%2FBoardGameTracker%2Fmaster%2FDiagrams%2FResource-diagram.drawio)
+
+Boxes:
 XML -link Drawio [Drawio xml-link](https://github.com/oja89/BoardGameTracker/blob/master/Diagrams/BaseDesign.drawio)
 
 URL -link Drawio [Dravio url](https://app.diagrams.net/#Hoja89%2FBoardGameTracker%2Fmaster%2FDiagrams%2FBaseDesign.drawio)
+
+
+
 
 ^^ save that as png too and link here
 
