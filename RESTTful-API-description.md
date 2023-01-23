@@ -69,12 +69,19 @@ Main focus is game "Terraforming Mars", but this "system" should be flexible eno
 
 Resources:
 Players - list of players whose stats have been saved. Nick should be unique.
+
 Points - Results of the games (how many points has the player at the end of game)
+
 "Corporation" *change name - in TM the player uses different corporations, these should be tracked too so end user can see if some corporation is op. In chess white or black?Expansions - Carcassonne and Terraforming Mars have different expansions. There should be possibility to select multiple choices, in case of TM: Corporate Era, Prelude, Venus Next, Colonies, Turmoil
+
 "Map" - Terraforming Mars has (officially) Tharsis, Hellas and Elysium (+unofficial)
+
 Date - At least the date of the game, maybe time too?
+
 Length - Duration of the game
+
 "Generations" - The number of generations in the game (Terraforming Mars), turns in other games?
+
 Starting player - player who started the game?
 
 **Match** - a match has a date, players, their placing (1st, 2nd...) and their points (should be shown in case of a tie in points)
@@ -149,15 +156,19 @@ The purpose of this task is to get more familiar with what an API is. This will 
 :pencil2: 
 
 Stuff done already on PWP:
+
 Kyykkä https://github.com/hyvonhan/Kyykka-Data-API 
+
 GameScores (squash) https://github.com/jolammi/GameScoresAPI/wiki/RESTTful-API-description
 
 Not for boardgames, but some onlinestuff:
+
 Amazon leaderboard stuff: https://developer.amazon.com/docs/leaderboardsandtournaments/game-api-ref.html
+
 Google Play leaderboard: https://developers.google.com/games/services/web/api/scores/get
 
-
 More related to boardgames, but not directly on this purpose:
+
  api for listing games from BoardGameGeek: https://github.com/crustymonkey/py-bgg
 
 
