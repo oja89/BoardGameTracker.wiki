@@ -60,7 +60,18 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
-:pencil2: *Write your description here*
+:pencil2: 
+
+BoardGameTracker gives users a convenient way to save, compare and visualize statistics and results for their offline or online games. 
+
+The scores can be added via different methods (Web, Telegram-bot) and statistics can be viewed through web service. 
+
+The API is flexible, so that it can be used for different types of games.
+
+For example: CS:GO, Kyykkä, Terraforming Mars, Carcassonne
+
+User is able to input their game stats directly via web API or through a Telegram bot.
+
 
 ---
 
@@ -89,7 +100,73 @@ This section is important because it outlines the concepts that you will later i
 
 ---
 
-:pencil2: *Write your text here and draw the diagram*
+:pencil2:
+Alustavaa:
+
+API allows users to input game results. The main concept used is a "Match". 
+
+Every match has a date, game, one or more players, and the finishing order of players. 
+
+The main focus is Terraforming Mars, so more fields are needed:
+Board
+Corporation
+Expansions
+Victory points
+Generations
+(Length)
+(Starting player)
+
+However, as we aim to make the API flexible, these names should be more general so the fit to other games as well.
+
+
+
+User are able check the statistics for matches, and find answers to questions like:
+When have I last won?
+Which corporation has the highest win%?
+How many generations on average does the game last with 3 players?
+
+General:
+XML -link Drawio [Drawio xml-link](https://github.com/oja89/BoardGameTracker/blob/master/Diagrams/Resource-diagram.drawio)
+
+URL -link Drawio [Dravio url](https://app.diagrams.net/#Hoja89%2FBoardGameTracker%2Fmaster%2FDiagrams%2FResource-diagram.drawio)
+
+Boxes:
+XML -link Drawio [Drawio xml-link](https://github.com/oja89/BoardGameTracker/blob/master/Diagrams/BaseDesign.drawio)
+
+URL -link Drawio [Dravio url](https://app.diagrams.net/#Hoja89%2FBoardGameTracker%2Fmaster%2FDiagrams%2FBaseDesign.drawio)
+
+
+
+
+^^ save that as png too and link here
+
+---------------
+
+Resources:
+Main resource:
+**Match** - a match has a date, players, their placing (1st, 2nd...) and their points (should be shown in case of a tie in points)
+
+Stuff needed:
+Game* - Which game is played (selection of the game has effect on extra questions: expansions, corporations, generations)
+
+Players - list of players whose stats have been saved. Nick should be unique.
+
+Points - Results of the games (how many points has the player at the end of game)
+
+"Corporation" *change name - in TM the player uses different corporations, these should be tracked too so end user can see if some corporation is op. In chess white or black?
+
+Expansions - Carcassonne and Terraforming Mars have different expansions. There should be possibility to select multiple choices, in case of TM: Corporate Era, Prelude, Venus Next, Colonies, Turmoil
+
+"Board" - Terraforming Mars has (officially) Tharsis, Hellas and Elysium (+unofficial)
+
+Date - At least the date of the game, maybe time too?
+
+"Generations" - Turns? How long was the game (not time, but the rounds)
+
+Length - Duration of the game (time)
+
+Starting player - player who started the game?
+
 
 ---
 
@@ -107,7 +184,15 @@ Describe at least one client and one service that could use your Web API. You mu
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: 
+
+### Telegram-bot for inputting data
+
+A bot that can be used for inputting data from games. Select game, add players, select additional options.
+
+### Website for stats
+
+Web interface where users can check through the data and look at statistics and previous matches.
 
 
 
@@ -129,7 +214,30 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 
 
-:pencil2: *Write your text here*
+:pencil2: 
+
+Similar:
+https://www.bgstatsapp.com/
+
+
+
+Stuff done already on PWP:
+
+Kyykkä https://github.com/hyvonhan/Kyykka-Data-API 
+
+GameScores (squash) https://github.com/jolammi/GameScoresAPI/wiki/RESTTful-API-description
+
+Not for boardgames, but some onlinestuff:
+
+Amazon leaderboard stuff: https://developer.amazon.com/docs/leaderboardsandtournaments/game-api-ref.html
+
+Google Play leaderboard: https://developers.google.com/games/services/web/api/scores/get
+
+More related to boardgames, but not directly on this purpose:
+
+ api for listing games from BoardGameGeek: https://github.com/crustymonkey/py-bgg
+
+
 
 ---
 
@@ -137,8 +245,8 @@ The purpose of this task is to get more familiar with what an API is. This will 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
+|Clone the repo and wiki, setup gh cli and git bash on own PC|Markus|2h| 
+|Write down concept of the project for other members|Markus|1h| 
+|Find related works|Markus|1h| 
 |||| 
 |||| 
