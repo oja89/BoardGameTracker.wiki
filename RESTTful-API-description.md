@@ -186,10 +186,11 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 :pencil2: 
 
+###BoardGameStats
 We found an app that works similarly to our API, https://www.bgstatsapp.com/ but there is no documentations for its API.
 The app also costs a few euros, so we did not test it.
 
-
+###Kyykka-Data-API
 Other a fairly similar score tracking Restful API is for example https://github.com/hyvonhan/Kyykka-Data-API which is used to collect game statistics from kyykkä matches. It was created for the programmable web project course in 2019. It is used to track player scores.
 
 The API has six different resources and all of them have unique URIs so same query gives same result every time. As a communication method it uses HTTP and GET, PUT, POST and DELETE and the resources are in json.  The API also uses hypermedia to deliver the available actions of the resource to users. The client is web-based, where one is able to see all the games in database and add new games and their statistics. 
@@ -197,10 +198,7 @@ The API has six different resources and all of them have unique URIs so same que
 As described earlier, this API was done for this course, so it may not be live. Nevertheless, it could be much of use for players of kyykkä and for the fans who want to keep track of their favourite players’ scores.
 
  
-
-
-GameScores (squash) https://github.com/jolammi/GameScoresAPI/wiki/RESTTful-API-description
-
+###GameScorekeeper
 GameScorekeeper API https://docs.gamescorekeeper.com/ saves data from Esports matches and it has two different APIs available. First API is the REST API, which gives all data from the past and starting times for upcoming matches. One needs an unique token to access the data. The second API is the Live Data API, where user is able to establish a websocket connection and retrieve statistics in real time. To access live data in this API one needs to access URI such as wss://host/v1/liveapi/<fixtureId> and an unique token is also needed to access the data. It has many clients such as: grid, transient, betway, pinnacle and draftkings.
 
 
