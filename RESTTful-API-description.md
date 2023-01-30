@@ -102,13 +102,13 @@ This section is important because it outlines the concepts that you will later i
 ---
 
 :pencil2:
-Alustavaa:
+Main function of the API is to allow users to input game results. 
+The main concept used is a "Match". 
 
-API allows users to input game results. The main concept used is a "Match". 
+Every match has _at least_ a date, game, one or more players, and the finishing order of players. 
 
-Every match has a date, game, one or more players, and the finishing order of players. 
-
-The main focus is Terraforming Mars, so more fields are needed:
+Main motivation for our API is boardgame "Terraforming Mars", and for that we need more fields.
+To allow this API to be used with other games too, these names should be as general as possible.
 Board
 Corporation
 Expansions
