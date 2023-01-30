@@ -229,6 +229,8 @@ GameScores (squash) https://github.com/jolammi/GameScoresAPI/wiki/RESTTful-API-d
 
 Not for boardgames, but some onlinestuff:
 
+https://docs.gamescorekeeper.com/
+
 Amazon leaderboard stuff: https://developer.amazon.com/docs/leaderboardsandtournaments/game-api-ref.html
 
 Google Play leaderboard: https://developers.google.com/games/services/web/api/scores/get
