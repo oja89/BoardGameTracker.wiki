@@ -105,19 +105,17 @@ This section is important because it outlines the concepts that you will later i
 
 Main function of the API is to allow users to input game results. As the motivation for our API is boardgame "Terraforming Mars", we need to get concepts for saving the important data. To allow this API to be used with other games too, these names should be as general as possible.
 
-The main concept is a _MATCH_. A match should have at least a _DATE_, _GAME_, one or more _PLAYERs_, and the finishing _ORDER_ of players. As this API aims to be flexible to work with many games, the other concepts for _MATCH_ should not be mandatory. 
+The main concept is a _MATCH_. A match should have at least a _DATE_, _GAME_, one or more _PLAYERs_, and the finishing _ORDER_ of players. As this API aims to be flexible to work with many games, the other concepts for _MATCH_ should not be mandatory. Users are able to add matches and edit matches they have added.
 
-Different _GAMEs_ have their own needs for additional fields. For Terraforming Mars (and CS:GO) we need also _MAP_ which indicates the map (or board) which the match was played on. In Terraforming Mars the corporation of player can indicated with _TEAM_, so that it is also compatible with CS:GO. In CS:GO there should be many players in the same team.
+Different _GAMEs_ have their own needs for additional fields. Users are able to add new games to the API. For Terraforming Mars (and CS:GO) we need _MAP_ which indicates the map (or board) which the match was played on. In Terraforming Mars the corporation of player can indicated with _TEAM_, so that it is also compatible with CS:GO. In CS:GO there should be many players in the same team. While inputting game results these values should be added if the game requires these.
 
-Terraforming Mars has different "expansions", those could be tracked with _RULESET_ to keep the name compatible with CS:GO as well.
-_POINTS_ tracks the final score of the players. In case of CS:GO or for example Tuppi the team itself should be able to score points as well. 
+Terraforming Mars has different "expansions", those could be tracked with _RULESET_ to keep the name compatible with CS:GO as well. These rulesets should be selectable in the client, so these might need to be a resource too. The ruleset is defined by the user adding the match, and the selection is also editable for the user who added the match.
+
+_POINTS_ tracks the final score of the players. This value is added while adding the results of a match (if the game has points) and editable for the user who added the match.
+
 _TURNS_ will be used to track the length of the game, in case of Terraforming Mars this is the number of Generations that the match lasted.
+This value is also added by the user adding the results of a match, and modifiable for the user.
 
-
-User are able check the statistics for matches, and find answers to questions like:
-When have I last won?
-Which corporation has the highest win%?
-How many generations on average does the game last with 3 players?
 
 General:
 XML -link Drawio [Drawio xml-link](https://github.com/oja89/BoardGameTracker/blob/master/Diagrams/Resource-diagram.drawio)
