@@ -156,11 +156,13 @@ Describe at least one client and one service that could use your Web API. You mu
 
 ### Telegram-bot for inputting data
 
-A bot that can be used for inputting data from games. Select game, add players, select additional options.
+A bot that can simplify recording of matches. User selects to add a match. The client provides the user list of possible games and the possibility to create a new game. User adds the players (possibly from a list of recent players) and their order, points and teams (or which fields are needed for that game). The client sends the information to the API and it is saved to the database.
 
-### Website for stats
+### Web interface where users can check through the data and look at statistics and previous matches.
 
-Web interface where users can check through the data and look at statistics and previous matches.
+User can look through the match histories of theirselves or of other players. The user can select a user and the client fetches the match history for that player from the database. 
+
+Another service could be used to create graphs from that data to visualize the data, or to create lists of top scores.
 
 
 
