@@ -103,30 +103,15 @@ This section is important because it outlines the concepts that you will later i
 
 :pencil2:
 
-Main function of the API is to allow users to input game results. 
-As the motivation for our API is boardgame "Terraforming Mars", we need to get concepts for saving the important data.
-To allow this API to be used with other games too, these names should be as general as possible.
+Main function of the API is to allow users to input game results. As the motivation for our API is boardgame "Terraforming Mars", we need to get concepts for saving the important data. To allow this API to be used with other games too, these names should be as general as possible.
 
-"MATCH" - The main concept of the API. A match has _at least_ a date, game, one or more players, and the finishing order of players. 
+The main concept is a _MATCH_. A match should have at least a _DATE_, _GAME_, one or more _PLAYERs_, and the finishing _ORDER_ of players. As this API aims to be flexible to work with many games, the other concepts for _MATCH_ should not be mandatory. 
 
-"DATE" - The date of the match.
+Different _GAMEs_ have their own needs for additional fields. For Terraforming Mars (and CS:GO) we need also _MAP_ which indicates the map (or board) which the match was played on. In Terraforming Mars the corporation of player can indicated with _TEAM_, so that it is also compatible with CS:GO. In CS:GO there should be many players in the same team.
 
-"GAME" - Which game was played.
-
-"PLAYER" - Nick of the player participating in the match.
-
-"ORDER" - What was the finishing order of players. In CS:GO and kyykkä there should be many players finishing 1st.
-
-"MAP" - In Terraforming Mars this is the board, in CS:GO the map. In Kyykkä this can be the place.
-
-"TEAM" - In Terraforming Mars this is the corporation. In CS:GO this can be the team name (in which case this must be allowed to be same for many players).
-
-"RULESET" - In Terraforming Mars the expansions used. In CS:GO the timers and friendly fire settings for example.
-
-"POINTS" - In Terraforming Mars the Victory Points. In CS:GO this could be the kills or the round wins.
-
-"TURNS" - In Terraforming Mars the number of Generations. In CS:GO the number of rounds.
-
+Terraforming Mars has different "expansions", those could be tracked with _RULESET_ to keep the name compatible with CS:GO as well.
+_POINTS_ tracks the final score of the players. In case of CS:GO or for example Tuppi the team itself should be able to score points as well. 
+_TURNS_ will be used to track the length of the game, in case of Terraforming Mars this is the number of Generations that the match lasted.
 
 
 User are able check the statistics for matches, and find answers to questions like:
