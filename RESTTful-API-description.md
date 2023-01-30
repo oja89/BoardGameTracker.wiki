@@ -211,7 +211,12 @@ Stuff done already on PWP:
 Kyykkä https://github.com/hyvonhan/Kyykka-Data-API 
 
 A similar score tracking Restful API is for example https://github.com/hyvonhan/Kyykka-Data-API which is used to collect game statistics from kyykkä matches. It was created for the programmable web project course in 2019. It is used to track player scores by themselves and their fans.
-The API has six different resources and all of them have unique URIs so same query gives same result every time. As a communication method it uses HTTP and GET, PUT, POIST and DELETE and the resources are in json.  this API, the client is web-based, where one is able to see all the games in database and add new games and their statistics. 
+
+The API has six different resources and all of them have unique URIs so same query gives same result every time. As a communication method it uses HTTP and GET, PUT, POST and DELETE and the resources are in json.  The API also uses hypermedia to deliver the available actions of the resource to users. The client is web-based, where one is able to see all the games in database and add new games and their statistics. 
+
+As described earlier, this API was done for this course, so it may not be live. Nevertheless, it could be much of use for players of kyykkä and for the fans who want to keep track of their favourite players’ scores.
+
+ 
 
 
 GameScores (squash) https://github.com/jolammi/GameScoresAPI/wiki/RESTTful-API-description
