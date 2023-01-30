@@ -200,5 +200,7 @@ GameScorekeeper API https://docs.gamescorekeeper.com/ saves data from Esports ma
 |Clone the repo and wiki, setup gh cli and git bash on own PC|Markus|2h| 
 |Write down concept of the project for other members|Markus|1h| 
 |Find related works|Markus|1h| 
-|||| 
-|||| 
+|Write API overview|Markus & Riina|2h|
+|Write Main concepts|Markus & Riina|2h|
+|Write API uses|Markus|1h|
+|Write related works|Riina|1h|
