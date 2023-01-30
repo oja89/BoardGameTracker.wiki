@@ -62,15 +62,16 @@ A really short version of an overview for the RESTful Web API could be:
 
 :pencil2: 
 
-BoardGameTracker gives users a convenient way to save, compare and visualize statistics and results for their offline or online games. 
+We decided to create BoardGameTracker to fulfill our needs of tracking statistics of board game matches.
 
-The scores can be added via different methods (Web, Telegram-bot) and statistics can be viewed through web service. 
+Combined with surrounding infrastructure, BoardGameTracker aims for creating a convenient way to save, compare and visualize statistics and results for their offline or online games. The scores can be added via different methods (Web, Telegram-bot) and statistics can be viewed through web service. 
 
-The API is flexible, so that it can be used for different types of games.
+The API is built to be flexible, so that it can be used for different types of games, for example CS:GO, Kyykkä, Terraforming Mars and Carcassonne.
+The API supports adding of different games, with options for different rulesets and maps. Users will be able to input match results, and add players to those matches and look for other users match histories.
 
-For example: CS:GO, Kyykkä, Terraforming Mars, Carcassonne
+By combining the API with a database, and visualization tools the users can see their statistics and create nice graphs from their recent matches.
+Also matchmaking and ELO-system can be added by adding components to the system.
 
-User is able to input their game stats directly via web API or through a Telegram bot.
 
 
 ---
