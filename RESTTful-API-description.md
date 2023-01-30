@@ -102,19 +102,24 @@ This section is important because it outlines the concepts that you will later i
 ---
 
 :pencil2:
+
 Main function of the API is to allow users to input game results. 
-The main concept used is a "Match". 
-
-Every match 
-
-Main motivation for our API is boardgame "Terraforming Mars", and for that we need more fields.
+As the motivation for our API is boardgame "Terraforming Mars", we need to get concepts for saving the important data.
 To allow this API to be used with other games too, these names should be as general as possible.
 
-"MATCH" - has _at least_ a date, game, one or more players, and the finishing order of players. 
+"MATCH" - The main concept of the API. A match has _at least_ a date, game, one or more players, and the finishing order of players. 
+
+"DATE" - The date of the match.
+
+"GAME" - Which game was played.
+
+"PLAYER" - Nick of the player participating in the match.
+
+"ORDER" - What was the finishing order of players. In CS:GO and kyykkä there should be many players finishing 1st.
 
 "MAP" - In Terraforming Mars this is the board, in CS:GO the map. In Kyykkä this can be the place.
 
-"TEAM" - In Terraforming Mars this is the corporation. In CS:GO this can be the team name (in which case this must be allowed to be same for many players)
+"TEAM" - In Terraforming Mars this is the corporation. In CS:GO this can be the team name (in which case this must be allowed to be same for many players).
 
 "RULESET" - In Terraforming Mars the expansions used. In CS:GO the timers and friendly fire settings for example.
 
