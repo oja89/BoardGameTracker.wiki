@@ -201,7 +201,7 @@ As described earlier, this API was done for this course, so it may not be live. 
 
 GameScores (squash) https://github.com/jolammi/GameScoresAPI/wiki/RESTTful-API-description
 
-https://docs.gamescorekeeper.com/
+GameScorekeeper API https://docs.gamescorekeeper.com/ saves data from Esports matches and it has two different APIs available. First API is the REST API, which gives all data from the past and starting times for upcoming matches. One needs an unique token to access the data. The second API is the Live Data API, where user is able to establish a websocket connection and retrieve statistics in real time. To access live data in this API one needs to access URI such as wss://host/v1/liveapi/<fixtureId> and an unique token is also needed to access the data. It has many clients such as: grid, transient, betway, pinnacle and draftkings.
 
 
 
