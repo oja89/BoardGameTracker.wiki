@@ -116,21 +116,7 @@ _POINTS_ tracks the final score of the players. This value is added while adding
 _TURNS_ will be used to track the length of the game, in case of Terraforming Mars this is the number of Generations that the match lasted.
 This value is also added by the user adding the results of a match, and modifiable for the user.
 
-
-General:
-XML -link Drawio [Drawio xml-link](https://github.com/oja89/BoardGameTracker/blob/master/Diagrams/Resource-diagram.drawio)
-
-URL -link Drawio [Dravio url](https://app.diagrams.net/#Hoja89%2FBoardGameTracker%2Fmaster%2FDiagrams%2FResource-diagram.drawio)
-
-Boxes:
-XML -link Drawio [Drawio xml-link](https://github.com/oja89/BoardGameTracker/blob/master/Diagrams/BaseDesign.drawio)
-
-URL -link Drawio [Dravio url](https://app.diagrams.net/#Hoja89%2FBoardGameTracker%2Fmaster%2FDiagrams%2FBaseDesign.drawio)
-
-
-
-
-^^ save that as png too and link here
+![Relationmodel](https://github.com/oja89/BoardGameTracker/wiki/uploads/relationmodel.png)
 
 ---------------
 
