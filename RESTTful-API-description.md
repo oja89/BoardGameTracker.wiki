@@ -105,19 +105,22 @@ This section is important because it outlines the concepts that you will later i
 Main function of the API is to allow users to input game results. 
 The main concept used is a "Match". 
 
-Every match has _at least_ a date, game, one or more players, and the finishing order of players. 
+Every match 
 
 Main motivation for our API is boardgame "Terraforming Mars", and for that we need more fields.
 To allow this API to be used with other games too, these names should be as general as possible.
-Board
-Corporation
-Expansions
-Victory points
-Generations
-(Length)
-(Starting player)
 
-However, as we aim to make the API flexible, these names should be more general so the fit to other games as well.
+"MATCH" - has _at least_ a date, game, one or more players, and the finishing order of players. 
+
+"MAP" - In Terraforming Mars this is the board, in CS:GO the map. In Kyykkä this can be the place.
+
+"TEAM" - In Terraforming Mars this is the corporation. In CS:GO this can be the team name (in which case this must be allowed to be same for many players)
+
+"RULESET" - In Terraforming Mars the expansions used. In CS:GO the timers and friendly fire settings for example.
+
+"POINTS" - In Terraforming Mars the Victory Points. In CS:GO this could be the kills or the round wins.
+
+"TURNS" - In Terraforming Mars the number of Generations. In CS:GO the number of rounds.
 
 
 
@@ -143,30 +146,6 @@ URL -link Drawio [Dravio url](https://app.diagrams.net/#Hoja89%2FBoardGameTracke
 
 ---------------
 
-Resources:
-Main resource:
-**Match** - a match has a date, players, their placing (1st, 2nd...) and their points (should be shown in case of a tie in points)
-
-Stuff needed:
-Game* - Which game is played (selection of the game has effect on extra questions: expansions, corporations, generations)
-
-Players - list of players whose stats have been saved. Nick should be unique.
-
-Points - Results of the games (how many points has the player at the end of game)
-
-"Corporation" *change name - in TM the player uses different corporations, these should be tracked too so end user can see if some corporation is op. In chess white or black?
-
-Expansions - Carcassonne and Terraforming Mars have different expansions. There should be possibility to select multiple choices, in case of TM: Corporate Era, Prelude, Venus Next, Colonies, Turmoil
-
-"Board" - Terraforming Mars has (officially) Tharsis, Hellas and Elysium (+unofficial)
-
-Date - At least the date of the game, maybe time too?
-
-"Generations" - Turns? How long was the game (not time, but the rounds)
-
-Length - Duration of the game (time)
-
-Starting player - player who started the game?
 
 
 ---
