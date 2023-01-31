@@ -103,15 +103,29 @@ This section is important because it outlines the concepts that you will later i
 
 :pencil2:
 
-Main function of the API is to allow users to input game results. As the motivation for our API is boardgame "Terraforming Mars", we need to get concepts for saving the important data. To allow this API to be used with other games too, these names should be as general as possible.
+Main function of the API is to allow users to input game results. As the motivation for our API is boardgame "Terraforming Mars", we need to get concepts for saving the important data. To allow this API to be used with other games too, these names should be as general as possible. We have selected Kyykkä and CS:GO as other examples for this API to be compatible with.
 
-The main concept is a _MATCH_. A match should have at least a _DATE_, _GAME_, one or more _PLAYERs_, and the finishing _ORDER_ of players. As this API aims to be flexible to work with many games, the other concepts for _MATCH_ should not be mandatory. Users are able to add matches and edit matches they have added.
+The main concept is a _MATCH_. 
 
-Different _GAMEs_ have their own needs for additional fields. Users are able to add new games to the API. For Terraforming Mars (and CS:GO) we need _MAP_ which indicates the map (or board) which the match was played on. In Terraforming Mars the corporation of player can indicated with _TEAM_, so that it is also compatible with CS:GO. In CS:GO there should be many players in the same team. While inputting game results these values should be added if the game requires these.
+Every match has a _DATE_, number of _TURNS_ the game lasted and the _GAME_ that was played.
+_GAMEs_ have different _MAPs_ and _RULESETs_.
+One or more _TEAMs_ participate in matches, and they have finishing _ORDER_ and the _TEAM_POINTS_ of a team.
+Every _TEAM_ has one or more _PLAYERs_ that can also score _PLAYER_POINTS_ individually.
+Users are able to add matches and edit matches they have added.
 
-Terraforming Mars has different "expansions", those could be tracked with _RULESET_ to keep the name compatible with CS:GO as well. These rulesets should be selectable in the client, so these might need to be a resource too. The ruleset is defined by the user adding the match, and the selection is also editable for the user who added the match.
+In Terraforming Mars the corporation of player can indicated with _TEAM_, so that it is also compatible with CS:GO. 
+In CS:GO there should be many players in the same team. 
+Both _PLAYERs_ and _TEAMs_ can score points. 
+In Terraforming Mars the player has same number of points as the team but in CS:GO and Kyykkä the teams' points and the players scores are not directly connected.
 
-_POINTS_ tracks the final score of the players. This value is added while adding the results of a match (if the game has points) and editable for the user who added the match.
+_TEAM_POINTS_ tracks the final score of the match while _PLAYER_POINTS_ has the individual scores for each player. 
+These values are added to API while adding the results of a match (if the game has points) and editable for the user who added the match.
+
+Different _GAMEs_ have their own needs for additional fields. Users are able to add new games to the API.  
+
+Terraforming Mars has different "expansions", those could be tracked with _RULESET_ to keep the name compatible with CS:GO as well. These rulesets should be selectable in the client, however it might be easier to start with having only the names of rulesets in the API. Each game has their own selection of rulesets. The ruleset is selected or added by the user adding the match, and the selection is also editable for the user who added the match.
+
+_MAPs_ works similarly to _RULESETs_; every game has one or more maps. These can be selected or added by the user adding the match results.
 
 _TURNS_ will be used to track the length of the game, in case of Terraforming Mars this is the number of Generations that the match lasted.
 This value is also added by the user adding the results of a match, and modifiable for the user.
@@ -204,3 +218,4 @@ GameScorekeeper API https://docs.gamescorekeeper.com/ saves data from Esports ma
 |Write Main concepts|Markus & Riina|2h|
 |Write API uses|Markus|1h|
 |Write related works|Riina|1h|
+|Revisit after starting designing the database|Markus|1h|
