@@ -131,8 +131,8 @@ Database model, not containing all data though:
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
+|Design of the db|Markus|3h| 
+|Database file db.py|Markus|2h| 
+|Database creation create_db.py|Markus|2h| 
 |||| 
 |||| 
