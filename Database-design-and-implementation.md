@@ -181,4 +181,4 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |Database file db.py|Markus|3h| 
 |Database creation create_db.py|Markus|2h| 
 |Database table models|Riina|2h| 
-|Readme file|Riina & Markus|2h| 
+|Readme file|Riina & Markus|1h| 
