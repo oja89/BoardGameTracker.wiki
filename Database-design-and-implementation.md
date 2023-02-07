@@ -79,8 +79,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 :pencil2: *The table can have the following structure*
 
-Database model, not containing all data though:
-![Relationmodel](https://github.com/oja89/BoardGameTracker/wiki/uploads/databasemodel.png)
+
 
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
@@ -103,7 +102,8 @@ Database model, not containing all data though:
 |name|string|16 chars|Name of the team|unique|| 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
-
+## Diagram presenting the relations:
+![Relationmodel](https://github.com/oja89/BoardGameTracker/wiki/uploads/databasemodel.png)
 ---
 
 ## Database implementation
