@@ -76,19 +76,6 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 </details>
 
 ---
-
-:pencil2: *The table can have the following structure*
-
-
-
-
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
-
 ### Players
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -100,6 +87,36 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|-|unique id|primary|-|
 |name|string|16 chars|Name of the team|unique, not null|-| 
+
+### Maps
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|integer|-|unique id|primary|-|
+|name|string|16 chars|Name of the map|not null|-|  
+|game_id|integer|-|game's id|-|FK to Games.id|  
+
+### Rulesets
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|integer|-|unique id|primary|-|
+|name|string|16 chars|Name of the ruleset|not null|-|  
+|game_id|integer|-|game's id|-|FK to Games.id|  
+
+### Games
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|integer|-|unique id|primary|-|
+|name|string|16 chars|Name of the game|unique, not null|-|
+  
+### Matches
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|integer|-|unique id|primary|-|
+|date|datetime|-|match's date|not null|-| 
+|turns|integer|-|amount of turns|not null|-| 
+|game_id|integer|-|game's id|-|FK to Games.id|-| 
+|ruleset_id|integer|-|ruleset's id|-|FK to Rulesets.id| 
+|map_id|integer|-|map's id|-|FK to Maps.id|
 
 ### Player_results
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
@@ -119,37 +136,6 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |match_id|integer|-|match's id|-|FK to Matches.id| 
 |team_id|integer|-|teams's id|-|FK to Teams.id| 
 
-### Matches
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|integer|-|unique id|primary|-|
-|date|datetime|-|match's date|not null|-| 
-|turns|integer|-|amount of turns|not null|-| 
-|game_id|integer|-|game's id|-|FK to Games.id|-| 
-|ruleset_id|integer|-|ruleset's id|-|FK to Rulesets.id| 
-|map_id|integer|-|map's id|-|FK to Maps.id|
-
-### Rulesets
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|integer|-|unique id|primary|-|
-|name|string|16 chars|Name of the ruleset|not null|-|  
-|game_id|integer|-|game's id|-|FK to Games.id|  
-
-### Maps
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|integer|-|unique id|primary|-|
-|name|string|16 chars|Name of the map|not null|-|  
-|game_id|integer|-|game's id|-|FK to Games.id|  
-
-### Games
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|integer|-|unique id|primary|-|
-|name|string|16 chars|Name of the game|unique, not null|-|  
-
-:pencil2: *Do not forget to include a diagram presenting the relations*
 ## Diagram presenting the relations:
 ![Relationmodel](https://github.com/oja89/BoardGameTracker/wiki/uploads/databasemodel.png)
 ---
