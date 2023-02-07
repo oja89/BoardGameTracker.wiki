@@ -114,7 +114,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|-|unique id|primary, unique|-|
-|points|float|XXXXXX|Points gotten|nullable=False|-| 
+|points|float|must be a float|Points gotten|nullable=False|-| 
 |match_id|integer|positive integer|match's id|nullable=False|FK to Matches.id| 
 |team_id|integer|positive integer|teams's id|nullable=False|FK to Teams.id| 
 
