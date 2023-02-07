@@ -90,6 +90,18 @@ Database model, not containing all data though:
 ||||||| 
 ||||||| 
 
+### Players
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|integer|Values that the type can take|unique id|primary, unique, auto-increment||
+|name|string|16 chars|Nickname of the player|unique|| 
+
+### Teams
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|integer|Values that the type can take|unique id|primary, unique, auto-increment||
+|name|string|16 chars|Name of the team|unique|| 
+
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
 ---
