@@ -122,7 +122,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|-|unique id|primary|-|
-|date|datetime|-|game of the match|nullable=False|-| 
+|date|datetime|-|match's date|nullable=False|-| 
 |turns|integer|-|amount of turns|nullable=False|-| 
 |game_id|integer|-|game's id|-|FK to Games.id|-| 
 |ruleset_id|integer|-|ruleset's id|-|FK to Rulesets.id| 
@@ -132,21 +132,21 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|-|unique id|primary|-|
-|name|string|16 chars|Name of the ruleset|unique|-|  
+|name|string|16 chars|Name of the ruleset|nullable=false|-|  
 |game_id|integer|-|game's id|-|FK to Games.id|  
 
 ### Maps
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|-|unique id|primary|-|
-|name|string|16 chars|Name of the map|unique|-|  
+|name|string|16 chars|Name of the map|nullable=false|-|  
 |game_id|integer|-|game's id|-|FK to Games.id|  
 
 ### Games
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|-|unique id|primary|-|
-|name|string|16 chars|Name of the game|unique|-|  
+|name|string|16 chars|Name of the game|unique, nullable=false|-|  
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 ## Diagram presenting the relations:
