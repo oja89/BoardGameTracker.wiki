@@ -115,6 +115,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|-|unique id|primary|-|
 |points|float|-|Points gotten|not null|-| 
+|order|integer|-|Finishing order of teams|not null|-| 
 |match_id|integer|-|match's id|-|FK to Matches.id| 
 |team_id|integer|-|teams's id|-|FK to Teams.id| 
 
