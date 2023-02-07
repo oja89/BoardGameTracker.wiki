@@ -92,61 +92,61 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 ### Players
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|integer|-|unique id|primary, unique|-|
+|id|integer|-|unique id|primary|-|
 |name|string|16 chars|Nickname of the player|unique|-| 
 
 ### Teams
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|integer|-|unique id|primary, unique|-|
+|id|integer|-|unique id|primary|-|
 |name|string|16 chars|Name of the team|unique|-| 
 
 ### Player_results
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|integer|-|unique id|primary, unique|-|
-|points|float|must be a float|Points gotten|nullable=False|-| 
-|match_id|integer|positive integer|match's id|nullable=False|FK to Matches.id| 
-|player_id|integer|positive integer|player's id|nullable=False|FK to Player.id| 
-|team_id|integer|positive integer|teams's id|nullable=False|FK to Teams.id| 
+|id|integer|-|unique id|primary|-|
+|points|float|-|Points gotten|nullable=False|-| 
+|match_id|integer|-|match's id|-|FK to Matches.id| 
+|player_id|integer|-|player's id|-|FK to Player.id| 
+|team_id|integer|-|teams's id|-|FK to Teams.id| 
 
 ### Team_results
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|integer|-|unique id|primary, unique|-|
+|id|integer|-|unique id|primary|-|
 |points|float|must be a float|Points gotten|nullable=False|-| 
-|match_id|integer|positive integer|match's id|nullable=False|FK to Matches.id| 
-|team_id|integer|positive integer|teams's id|nullable=False|FK to Teams.id| 
+|match_id|integer|-|match's id|-|FK to Matches.id| 
+|team_id|integer|-|teams's id|-|FK to Teams.id| 
 
 ### Matches
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|integer|-|unique id|primary, unique|-|
-|date|datetime|must be a date|game of the match|nullable=False|-| 
-|turns|integer|positive integer|amount of turns|nullable=False|-| 
-|game_id|integer|positive integer|game's id|nullable=False|FK to Games.id| 
-|ruleset_id|integer|positive integer|ruleset's id|nullable=False|FK to Rulesets.id| 
-|map_id|integer|positive integer|map's id|nullable=False|FK to Maps.id|
+|id|integer|-|unique id|primary|-|
+|date|datetime|-|game of the match|nullable=False|-| 
+|turns|integer|-|amount of turns|nullable=False|-| 
+|game_id|integer|-|game's id|-|FK to Games.id|-| 
+|ruleset_id|integer|-|ruleset's id|-|FK to Rulesets.id| 
+|map_id|integer|-|map's id|-|FK to Maps.id|
 
 ### Rulesets
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|integer|-|unique id|primary, unique|-|
-|name|string|16 chars|Name of the ruleset|nullable=False|-|  
-|game_id|integer|positive integer|game's id|nullable=False|FK to Games.id|  
+|id|integer|-|unique id|primary|-|
+|name|string|16 chars|Name of the ruleset|unique|-|  
+|game_id|integer|-|game's id|-|FK to Games.id|  
 
 ### Maps
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|integer|-|unique id|primary, unique|-|
-|name|string|16 chars|Name of the map|nullable=False|-|  
-|game_id|integer|positive integer|game's id|nullable=False|FK to Games.id|  
+|id|integer|-|unique id|primary|-|
+|name|string|16 chars|Name of the map|unique|-|  
+|game_id|integer|-|game's id|-|FK to Games.id|  
 
 ### Games
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|integer|-|unique id|primary, unique|-|
-|name|string|16 chars|Name of the game|nullable=False|-|  
+|id|integer|-|unique id|primary|-|
+|name|string|16 chars|Name of the game|unique|-|  
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 ## Diagram presenting the relations:
