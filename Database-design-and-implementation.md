@@ -93,7 +93,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|-|unique id|primary|-|
-|name|string|16 chars|Nickname of the player|unique|-| 
+|name|string|16 chars|Nickname of the player|unique, not null|-| 
 
 ### Teams
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
