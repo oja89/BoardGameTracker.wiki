@@ -238,7 +238,7 @@ Explain your authentication scheme here. Describe the authentication requirement
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Project layout update|Markus|2h| 
 |||| 
 |||| 
 |||| 
