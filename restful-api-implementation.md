@@ -56,10 +56,12 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 |  Resource name       | Resource url         | Resource description         | Supported Methods    | Implemented |
 |:-------------------: |:--------------------:|:----------------------------:|:--------------------:|:-----------:|
-|PlayerCollection      |/api/player/          |all players                   |GET, POST             |YES, ALMOST  |
-|PlayerItem            |/api/player/(player)/ |information of a player       |GET, PUT, DELETE      |             |
+|PlayerCollection      |/api/player/          |all players                   |GET, POST             |YES         |
+|PlayerItem            |/api/player/(player_name)/ |information of a player       |GET, PUT, DELETE      |             |
+|TeamCollection      |/api/team/          |all teams                   |GET, POST             |YES, ALMOST  |
+|TeamItem            |/api/team/(player_name)/ |information of a team       |GET, PUT, DELETE      |             |
 |MatchCollection       |/api/match/           |all matches                   |GET, POST             |YES          |
-|MatchItem             |/api/match/(match)/   |information of a match        | GET, PUT, DELETE     |             |
+|MatchItem             |/api/match/(match_id)/   |information of a match        | GET, PUT, DELETE     |             |
 ---
 
 ## Basic implementation
