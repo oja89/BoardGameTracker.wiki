@@ -56,9 +56,10 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Resource Name 1       |              |                      |                      |             |
-|Resource Name 2       |              |                      |                      |             |
-
+|PlayerCollection      |/player       |player's matches      |GET, POST             |YES, ALMOST  |
+|PlayerItem            |              |add, delete, get user |GET, PUT, DELETE      |             |
+|MatchCollection       |/match        |matches               |GET, (POST)                   |YES          |
+|MatchItem             |              |add, delete, get match | GET, PUT, DELETE     |             |
 ---
 
 ## Basic implementation
