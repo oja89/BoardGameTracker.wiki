@@ -240,10 +240,15 @@ Explain your authentication scheme here. Describe the authentication requirement
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
-|:------: |:----------:|:----------------:|
+|:----------------------------------------: |:----------:|:----------------:|
 |Project layout update|Markus|2h| 
-|||| 
-|||| 
-|||| 
+|Player resource to work with GET|Markus|2h|
+|Adding and then removing MASON builders|Mason|1h|
+|Other methods for Player|Markus|1h|
+|Add first pytest module|Markus|1h| 
+|Check caching and authentication|Riina|1h|
+|Add serializations and schemas for all|Riina|1h| 
+|Implement Match-resource and methods|Riina|2h|
+
 
 
