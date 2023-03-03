@@ -62,6 +62,14 @@ A list of all resourcess. Each resource should include its URL, a short descript
 |TeamItem            |/api/team/(player_name)/ |information of a team       |GET, PUT, DELETE      |             |
 |MatchCollection       |/api/match/           |all matches                   |GET, POST             |YES          |
 |MatchItem             |/api/match/(match_id)/   |information of a match        | GET, PUT, DELETE     |             |
+|MapCollection       |/api/map/           |all maps                |GET, POST             |YES          |
+|MapCollection       |/api/game/<game:game>/map/           |all maps of a specific game          |GET, POST             |YES          |
+|MapItem             |/api/map/<map:map>/   |information of a match with id        | GET, PUT, DELETE     |             |
+|MapItem             |/api/game/<game:game>/map/<map:map>/   |       | GET, PUT, DELETE     |             |
+|RulesetCollection       |/api/ruleset/          |all rulesets                |GET, POST             |YES          |
+|RulesetCollection       |/api/game/<game:game>/ruleset/        |all rulesets of a specific game               |GET, POST             |YES          |
+|RulesetItem             |/api/game/<game:game>/ruleset   |       | GET, PUT, DELETE     |             |
+|RulesetItem             |/api/ruleset/<ruleset:ruleset>/  |       | GET, PUT, DELETE     |             |
 ---
 
 ## Basic implementation
