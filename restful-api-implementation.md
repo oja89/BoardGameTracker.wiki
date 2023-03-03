@@ -249,6 +249,8 @@ Explain your authentication scheme here. Describe the authentication requirement
 |Check caching and authentication|Riina|1h|
 |Add serializations and schemas for all|Riina|1h| 
 |Implement Match-resource and methods|Riina|2h|
+|Implement first version of maps and rulesets for games|Riina|2h|
+|Reworked the ruleset and map searching|Markus|2h|
 
 
 
