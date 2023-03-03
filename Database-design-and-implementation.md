@@ -76,6 +76,11 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 </details>
 
 ---
+### REWORKS DURING DL3 ARE NOT UPDATED HERE (3.3.2023):
+Map name no longer unique
+Lots of relationships added between tables
+
+
 ### Players
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
