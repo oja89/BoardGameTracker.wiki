@@ -60,8 +60,8 @@ A list of all resourcess. Each resource should include its URL, a short descript
 |PlayerItem            |`/api/player/<player_name>/`         |player info, number of matches|GET, PUT, DELETE      |YES          |
 |TeamCollection        |`/api/team/`                         |all teams                     |GET, POST             |YES          |
 |TeamItem              |`/api/team/<team_name>/`             |team info, number of matches  |GET, PUT, DELETE      |YES          |
-|MatchCollection       |`/api/match/`                        |all matches                   |GET, POST             |YES          |
-|MatchItem             |`/api/match/<match_id>/`             |match info, show results      |GET, PUT, DELETE      |YES          |
+|GameCollection        |`/api/game/`                         |all games                     |GET, POST             |NO           |
+|GameItem              |`/api/game/<game>/`                  |game info, show match dates   |GET, PUT, DELETE      |NO           |
 |MapCollection         |`/api/map/`                          |all maps, show info           |GET                   |YES          |
 |MapCollection         |`/api/game/<game>/map/`              |maps of a specific game       |GET, POST             |YES          |
 |MapItem               |`/api/map/<map>/`                    |map info, number of matches   |GET, PUT, DELETE      |YES          |
@@ -70,8 +70,8 @@ A list of all resourcess. Each resource should include its URL, a short descript
 |RulesetCollection     |`/api/game/<game>/ruleset/`          |rulesets of a game            |GET, POST             |YES          |
 |RulesetItem           |`/api/game/<game>/ruleset/<ruleset>/`|ruleset info,number of matches|GET, PUT, DELETE      |YES          |
 |RulesetItem           |`/api/ruleset/<ruleset>/`            |ruleset info,number of matches|GET, PUT, DELETE      |YES          |
-|GameCollection        |`/api/game/`                         |all games                     |GET, POST             |YES          |
-|GameItem              |`/api/game/<game>/`                  |game info, show match dates   |GET, PUT, DELETE      |YES          |
+|MatchCollection       |`/api/match/`                        |all matches                   |GET, POST             |YES          |
+|MatchItem             |`/api/match/<match_id>/`             |match info, show results      |GET, PUT, DELETE      |YES          |
 |PlayerResultCollection|`/api/player/<player>/result/`       | all results of a player      |GET                   |YES          |
 |PlayerResultCollection|`/api/match/<match>/playerresults/`  | playerresults of a match     |GET                   |YES          |
 |TeamResultCollection  |`/api/team/<team>/result/`           | all results of a team        |GET                   |YES          |
