@@ -64,12 +64,14 @@ A list of all resourcess. Each resource should include its URL, a short descript
 |MatchItem             |/api/match/(match_id)/   |information of a match        | GET, PUT, DELETE     |             |
 |MapCollection       |/api/map/           |all maps                |GET, POST             |YES          |
 |MapCollection       |/api/game/<game:game>/map/           |all maps of a specific game          |GET, POST             |YES          |
-|MapItem             |/api/map/<map:map>/   |information of a match with id        | GET, PUT, DELETE     |             |
-|MapItem             |/api/game/<game:game>/map/<map:map>/   |       | GET, PUT, DELETE     |             |
+|MapItem             |/api/map/<map:map>/   |information of a match with id        | GET, PUT, DELETE     |     YES        |
+|MapItem             |/api/game/<game:game>/map/<map:map>/   |       | GET, PUT, DELETE     |       YES      |
 |RulesetCollection       |/api/ruleset/          |all rulesets                |GET, POST             |YES          |
 |RulesetCollection       |/api/game/<game:game>/ruleset/        |all rulesets of a specific game               |GET, POST             |YES          |
-|RulesetItem             |/api/game/<game:game>/ruleset   |       | GET, PUT, DELETE     |             |
-|RulesetItem             |/api/ruleset/<ruleset:ruleset>/  |       | GET, PUT, DELETE     |             |
+|RulesetItem             |/api/game/<game:game>/ruleset   |       | GET, PUT, DELETE     |       YES      |
+|RulesetItem             |/api/ruleset/<ruleset:ruleset>/  |       | GET, PUT, DELETE     |       YES      |
+|GameCollection       |/api/game/       |all games             |GET, POST             |YES          |
+|GameItem             |/api/game/<game:game>/ |    | GET, PUT, DELETE     |        YES     |
 ---
 
 ## Basic implementation
