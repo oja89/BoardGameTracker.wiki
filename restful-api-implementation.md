@@ -267,3 +267,4 @@ Explain your authentication scheme here. Describe the authentication requirement
 |Add results to API|Markus|2h|
 |Rework player and team pages|Markus|1h|
 |Tests, debugging|Riina|4h|
+|Fixing issues with routing|Markus|2h|
