@@ -63,15 +63,19 @@ A list of all resourcess. Each resource should include its URL, a short descript
 |MatchCollection       |/api/match/           |all matches                   |GET, POST             |YES          |
 |MatchItem             |/api/match/(match_id)/   |information of a match        | GET, PUT, DELETE     |             |
 |MapCollection       |/api/map/           |all maps                |GET, POST             |YES          |
-|MapCollection       |/api/game/<game:game>/map/           |all maps of a specific game          |GET, POST             |YES          |
-|MapItem             |/api/map/<map:map>/   |information of a match with id        | GET, PUT, DELETE     |     YES        |
-|MapItem             |/api/game/<game:game>/map/<map:map>/   |       | GET, PUT, DELETE     |       YES      |
+|MapCollection       |/api/game/(game)/map/           |all maps of a specific game          |GET, POST             |YES          |
+|MapItem             |/api/map/(map)/   |information of a match with id        | GET, PUT, DELETE     |     YES        |
+|MapItem             |/api/game/<game)/map/<map)/   |       | GET, PUT, DELETE     |       YES      |
 |RulesetCollection       |/api/ruleset/          |all rulesets                |GET, POST             |YES          |
-|RulesetCollection       |/api/game/<game:game>/ruleset/        |all rulesets of a specific game               |GET, POST             |YES          |
-|RulesetItem             |/api/game/<game:game>/ruleset   |       | GET, PUT, DELETE     |       YES      |
-|RulesetItem             |/api/ruleset/<ruleset:ruleset>/  |       | GET, PUT, DELETE     |       YES      |
+|RulesetCollection       |/api/game/(game)/ruleset/        |all rulesets of a specific game               |GET, POST             |YES          |
+|RulesetItem             |/api/game/(game)/ruleset/   |       | GET, PUT, DELETE     |       YES      |
+|RulesetItem             |/api/ruleset/(ruleset)/  |       | GET, PUT, DELETE     |       YES      |
 |GameCollection       |/api/game/       |all games             |GET, POST             |YES          |
-|GameItem             |/api/game/<game:game>/ |    | GET, PUT, DELETE     |        YES     |
+|GameItem             |/api/game/(game)/ |    | GET, PUT, DELETE     |        YES     |
+|PlayerResultCollection | /api/player/(player)/result/| all results of a player | GET | YES |
+|PlayerResultCollection | /api/match/(match)/playerresults/| playerresults of a match| GET | YES |
+|TeamResultCollection | /api/team/(team)/result/| all results of a team| GET | YES |
+|TeamResultCollection | /api/match/(match)/teamresults/| teamresults of a match| GET | YES |
 ---
 
 ## Basic implementation
@@ -261,6 +265,5 @@ Explain your authentication scheme here. Describe the authentication requirement
 |Implement Match-resource and methods|Riina|2h|
 |Implement first version of maps and rulesets for games|Riina|2h|
 |Reworked the ruleset and map searching|Markus|2h|
-
-
+|Add results to API|Markus|2h|
 
