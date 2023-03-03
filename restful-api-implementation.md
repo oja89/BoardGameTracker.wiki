@@ -54,8 +54,8 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 :pencil2: *List your resources here. You can use the table below for listing resources. You can also list unimplemented resources if you think they are worth mentioning*
 
-|  Resource name       | Resource url                      | Resource description         | Supported Methods    | Implemented |
-|:-------------------: |:---------------------------------:|:----------------------------:|:--------------------:|:-----------:|
+|  Resource name       | Resource url                        | Resource description         | Supported Methods    | Implemented |
+|:-------------------: |:-----------------------------------:|:----------------------------:|:--------------------:|:-----------:|
 |PlayerCollection      |`/api/player/`                       |all players                   |GET, POST             |YES          |
 |PlayerItem            |`/api/player/<player_name>/`         |information of a player       |GET, PUT, DELETE      |             |
 |TeamCollection        |`/api/team/`                         |all teams                     |GET, POST             |YES, ALMOST  |
