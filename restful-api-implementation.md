@@ -227,7 +227,7 @@ Explain your caching decisions here. Include an explanation for every GET method
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: *To access data with less bandwidth usage all big data queries are cached for 30 seconds. These are gets from: GameCollection, RulesetCollection, MapCollection, MatchCollection, PlayerCollection, PlayerResultCollection, TeamCollection
 
 ---
 
