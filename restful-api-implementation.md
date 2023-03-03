@@ -65,7 +65,7 @@ A list of all resourcess. Each resource should include its URL, a short descript
 |MapCollection       |/api/map/           |all maps                |GET, POST             |YES          |
 |MapCollection       |/api/game/(game)/map/           |all maps of a specific game          |GET, POST             |YES          |
 |MapItem             |/api/map/(map)/   |information of a match with id        | GET, PUT, DELETE     |     YES        |
-|MapItem             |/api/game/<game)/map/<map)/   |       | GET, PUT, DELETE     |       YES      |
+|MapItem             |/api/game/(game)/map/(map)/   |       | GET, PUT, DELETE     |       YES      |
 |RulesetCollection       |/api/ruleset/          |all rulesets                |GET, POST             |YES          |
 |RulesetCollection       |/api/game/(game)/ruleset/        |all rulesets of a specific game               |GET, POST             |YES          |
 |RulesetItem             |/api/game/(game)/ruleset/   |       | GET, PUT, DELETE     |       YES      |
@@ -257,7 +257,7 @@ Explain your authentication scheme here. Describe the authentication requirement
 |:----------------------------------------: |:----------:|:----------------:|
 |Project layout update|Markus|2h| 
 |Player resource to work with GET|Markus|2h|
-|Adding and then removing MASON builders|Mason|1h|
+|Adding and then removing MASON builders|Markus|1h|
 |Other methods for Player|Markus|1h|
 |Add first pytest module|Markus|1h| 
 |Check caching and authentication|Riina|1h|
