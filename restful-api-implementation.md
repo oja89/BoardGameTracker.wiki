@@ -56,12 +56,12 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 |  Resource name       | Resource url                        | Resource description         | Supported Methods    | Implemented |
 |:-------------------: |:-----------------------------------:|:----------------------------:|:--------------------:|:-----------:|
-|PlayerCollection      |`/api/player/`                       |all players                   |GET, POST             |YES          |
-|PlayerItem            |`/api/player/<player_name>/`         |information of a player       |GET, PUT, DELETE      |             |
-|TeamCollection        |`/api/team/`                         |all teams                     |GET, POST             |YES, ALMOST  |
-|TeamItem              |`/api/team/<team_name>/`             |information of a team         |GET, PUT, DELETE      |             |
+|PlayerCollection      |`/api/player/`                       |show all players              |GET, POST             |YES          |
+|PlayerItem            |`/api/player/<player_name>/`         |player info, show past games  |GET, PUT, DELETE      |YES          |
+|TeamCollection        |`/api/team/`                         |all teams                     |GET, POST             |YES          |
+|TeamItem              |`/api/team/<team_name>/`             |team info, show past games    |GET, PUT, DELETE      |YES          |
 |MatchCollection       |`/api/match/`                        |all matches                   |GET, POST             |YES          |
-|MatchItem             |`/api/match/<match_id>/`             |information of a match        |GET, PUT, DELETE      |             |
+|MatchItem             |`/api/match/<match_id>/`             |match info, show results      |GET, PUT, DELETE      |YES          |
 |MapCollection         |`/api/map/`                          |all maps                      |GET                   |YES          |
 |MapCollection         |`/api/game/<game>/map/`              |all maps of a specific game   |GET, POST             |YES          |
 |MapItem               |`/api/map/<map>/`                    |information of a match with id|GET, PUT, DELETE      |YES          |
