@@ -266,5 +266,5 @@ Explain your authentication scheme here. Describe the authentication requirement
 |Reworked the ruleset and map searching|Markus|2h|
 |Add results to API|Markus|2h|
 |Rework player and team pages|Markus|1h|
-|Tests, debugging|Riina|4h|
+|Tests, debugging, error handling|Riina|8h|
 |Fixing issues with routing|Markus|2h|
