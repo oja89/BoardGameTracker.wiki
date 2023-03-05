@@ -72,10 +72,12 @@ A list of all resourcess. Each resource should include its URL, a short descript
 |RulesetItem           |`/api/ruleset/<ruleset>/`            |ruleset info,number of matches|GET, PUT, DELETE      |YES          |
 |MatchCollection       |`/api/match/`                        |all matches                   |GET, POST             |YES          |
 |MatchItem             |`/api/match/<match_id>/`             |match info, show results      |GET, PUT, DELETE      |YES          |
-|PlayerResultCollection|`/api/player/<player>/result/`       | all results of a player      |GET                   |YES          |
-|PlayerResultCollection|`/api/match/<match_id>/playerresult/`| all playerresults of a match |GET (PUT)             |YES (GET)    |
-|TeamResultCollection  |`/api/team/<team>/result/`           | all results of a team        |GET                   |YES          |
-|TeamResultCollection  |`/api/match/<match_id>/teamresult/`  | all teamresults of a match   |GET (PUT)             |YES (GET)    |
+|PlayerResultCollection|`/api/player/<player>/result/`       |all results of a player       |GET                   |YES          |
+|PlayerResultCollection|`/api/match/<match_id>/playerresult/`|all playerresults of a match  |GET                   |YES          |
+|PlayerResultItem      |                                     |way to edit result            |                      |NO           |
+|TeamResultCollection  |`/api/team/<team>/result/`           |all results of a team         |GET                   |YES          |
+|TeamResultCollection  |`/api/match/<match_id>/teamresult/`  |all teamresults of a match    |GET                   |YES          |
+|Team  ResultItem      |                                     |way to edit result            |                      |NO           |
 
 ---
 
