@@ -227,13 +227,13 @@ Write a short rationale of how URL converters are used, including your thoughts 
 ---
 
 :pencil2: 
-We have converters for almost all resources.
-PlayerConverter; "player", uses player name
-MatchConverter; "match", uses match id
-GameConverter; "game", uses game name
-TeamConverter; "team", uses team name
-RulesetConverter; "ruleset", uses ruleset id
-MapConverter; "map", uses map id (not name, because we changed name to be not unique so that different games can have same name)
+We have converters for almost all resources:
+* PlayerConverter; "player", uses player name
+* MatchConverter; "match", uses match id
+* GameConverter; "game", uses game name
+* TeamConverter; "team", uses team name
+* RulesetConverter; "ruleset", uses ruleset id
+* MapConverter; "map", uses map id (not name, because we changed name to be not unique so that different games can have same name)
 
 Results have no converter, but mainly because they are not fully implemented yet.
 
