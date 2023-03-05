@@ -73,9 +73,9 @@ A list of all resourcess. Each resource should include its URL, a short descript
 |MatchCollection       |`/api/match/`                        |all matches                   |GET, POST             |YES          |
 |MatchItem             |`/api/match/<match_id>/`             |match info, show results      |GET, PUT, DELETE      |YES          |
 |PlayerResultCollection|`/api/player/<player>/result/`       | all results of a player      |GET                   |YES          |
-|PlayerResultCollection|`/api/match/<match_id>/playerresults/`| all playerresults of a match|GET (PUT)             |YES (GET)    |
+|PlayerResultCollection|`/api/match/<match_id>/playerresult/`| all playerresults of a match |GET (PUT)             |YES (GET)    |
 |TeamResultCollection  |`/api/team/<team>/result/`           | all results of a team        |GET                   |YES          |
-|TeamResultCollection  |`/api/match/<match_id>/teamresults/` | all teamresults of a match   |GET (PUT)             |YES (GET)    |
+|TeamResultCollection  |`/api/match/<match_id>/teamresult/`  | all teamresults of a match   |GET (PUT)             |YES (GET)    |
 
 ---
 
