@@ -172,9 +172,15 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 ---
 
 :pencil2: 
-Addressability: There are URIs for each of the resources
-Uniform interface: Standard GET, POST, PUT and DELETE are used, no custom controls.
-Statelessness: No "next" or "previous" commands.
+Addressability: There are URIs for each of the resources.
+
+Uniform interface: Standard GET, POST, PUT and DELETE are used, no custom controls:
+If you would like to check what games exists, using GET on /api/game/ gives you all games.
+If you like to add a game, using POST on /api/game/ with a game name in json '{"name":"Chess"}' adds a new game to database.
+If you want to change the name of the game, using PUT on /api/game/Chess/ with json '{"name":"Checkers"}' changes the name to "Checkers.
+If you want to delete the game, using DELETE on /api/game/Checkers/ deletes it.
+
+Statelessness: No "next" or "previous" commands. It doesn't matter where the URL is called, the result is always the same regardless of the client if the database itself has not been changed.
 
 
 
