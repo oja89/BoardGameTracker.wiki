@@ -171,7 +171,12 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: 
+Addressability: There are URIs for each of the resources
+Uniform interface: Standard GET, POST, PUT and DELETE are used, no custom controls.
+Statelessness: No "next" or "previous" commands.
+
+
 
 ---
 
@@ -200,7 +205,16 @@ Write a short rationale of how URL converters are used, including your thoughts 
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: 
+We have converters for almost all resources.
+PlayerConverter; "player", uses player name
+MatchConverter; "match", uses match id
+GameConverter; "game", uses game name
+TeamConverter; "team", uses team name
+RulesetConverter; "ruleset", uses ruleset id
+MapConverter; "map", uses map id (not name, because we changed name to be not unique so that different games can have same name)
+
+Results have no converter, but mainly because they are not fully implemented yet.
 
 ---
 
@@ -217,7 +231,10 @@ Write a short description of your JSON schemas, including key decision making fo
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: 
+Our project has quite simple datastructures, and the schemas are loose.
+We only check that values are numbers or text, not their length.
+Only schema using format is on "Match" where date is checked with date-time.
 
 ---
 
@@ -272,3 +289,4 @@ Explain your authentication scheme here. Describe the authentication requirement
 |Rework player and team pages|Markus|1h|
 |Tests, debugging, error handling|Riina|8h|
 |Fixing issues with routing|Markus|2h|
+|Results routings, wiki update|Markus|2h|
