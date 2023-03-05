@@ -60,8 +60,8 @@ A list of all resourcess. Each resource should include its URL, a short descript
 |PlayerItem            |`/api/player/<player_name>/`         |player info, number of matches|GET, PUT, DELETE      |YES          |
 |TeamCollection        |`/api/team/`                         |all teams                     |GET, POST             |YES          |
 |TeamItem              |`/api/team/<team_name>/`             |team info, number of matches  |GET, PUT, DELETE      |YES          |
-|GameCollection        |`/api/game/`                         |all games                     |GET, POST             |NO           |
-|GameItem              |`/api/game/<game>/`                  |game info, show match dates   |GET, PUT, DELETE      |NO           |
+|GameCollection        |`/api/game/`                         |all games                     |GET, POST             |YES          |
+|GameItem              |`/api/game/<game>/`                  |game info, show match dates   |GET, PUT, DELETE      |YES          |
 |MapCollection         |`/api/map/`                          |all maps, show info           |GET                   |YES          |
 |MapCollection         |`/api/game/<game>/map/`              |maps of a specific game       |GET, POST             |YES          |
 |MapItem               |`/api/map/<map>/`                    |map info, number of matches   |GET, PUT, DELETE      |YES          |
