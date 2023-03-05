@@ -57,9 +57,9 @@ A list of all resourcess. Each resource should include its URL, a short descript
 |  Resource name       | Resource url                        | Resource description         | Supported Methods    | Implemented |
 |:-------------------: |:-----------------------------------:|:----------------------------:|:--------------------:|:-----------:|
 |PlayerCollection      |`/api/player/`                       |show all players              |GET, POST             |YES          |
-|PlayerItem            |`/api/player/<player_name>/`         |player info, number of matches|GET, PUT, DELETE      |YES          |
+|PlayerItem            |`/api/player/<player>/`              |player info, number of matches|GET, PUT, DELETE      |YES          |
 |TeamCollection        |`/api/team/`                         |all teams                     |GET, POST             |YES          |
-|TeamItem              |`/api/team/<team_name>/`             |team info, number of matches  |GET, PUT, DELETE      |YES          |
+|TeamItem              |`/api/team/<team>/`                  |team info, number of matches  |GET, PUT, DELETE      |YES          |
 |GameCollection        |`/api/game/`                         |all games                     |GET, POST             |YES          |
 |GameItem              |`/api/game/<game>/`                  |game info, show match dates   |GET, PUT, DELETE      |YES          |
 |MapCollection         |`/api/map/`                          |all maps, show info           |GET                   |YES          |
@@ -73,10 +73,10 @@ A list of all resourcess. Each resource should include its URL, a short descript
 |MatchCollection       |`/api/match/`                        |all matches                   |GET, POST             |YES          |
 |MatchItem             |`/api/match/<match_id>/`             |match info, show results      |GET, PUT, DELETE      |YES          |
 |PlayerResultCollection|`/api/player/<player>/result/`       |all results of a player       |GET                   |YES          |
-|PlayerResultCollection|`/api/match/<match_id>/playerresult/`|all playerresults of a match  |GET                   |YES          |
+|PlayerResultCollection|`/api/match/<match>/playerresult/`   |all playerresults of a match  |GET                   |YES          |
 |PlayerResultItem      |                                     |way to edit result            |GET, PUT, DELETE      |NO           |
 |TeamResultCollection  |`/api/team/<team>/result/`           |all results of a team         |GET                   |YES          |
-|TeamResultCollection  |`/api/match/<match_id>/teamresult/`  |all teamresults of a match    |GET                   |YES          |
+|TeamResultCollection  |`/api/match/<match>/teamresult/`     |all teamresults of a match    |GET                   |YES          |
 |Team  ResultItem      |                                     |way to edit result            |GET, PUT, DELETE      |NO           |
 
 ---
