@@ -172,23 +172,30 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 ---
 
 :pencil2: 
-Addressability: There are URIs for each of the resources, and the routes are logical.
-* For example, /api/game/ gives list of games.
-* /api/game/CS:GO/ gives information of game named CS:GO.
-* /api/game/CS:GO/map/ gives maps of CS:GO
-* /api/game/CS:GO/map/1/ gives information of a map in CS:GO (name is not used, because it is not defined unique)
-* /api/game/CS:GO/ruleset/ gives rulesets of CS:GO
-* /api/game/CS:GO/ruleset/1/ gives information of a ruleset in CS:GO
-* /api/map/ can also be used to see all maps for all games 
-* /api/ruleset/ can be used to see all rulesets for all games
+Addressability: 
 
-Uniform interface: Standard GET, POST, PUT and DELETE are used, no custom controls:
-* If you would like to check what games exists, using GET on /api/game/ gives you all games.
-* If you like to add a game, using POST on /api/game/ with a game name in json {"name":"Chess"} adds a new game to database.
-* If you want to change the name of the game, using PUT on /api/game/Chess/ with json {"name":"Checkers"} changes the name to "Checkers".
-* If you want to delete the game, using DELETE on /api/game/Checkers/ deletes it.
+There are URIs for each of the resources, and the routes are logical.
+* For example, 
+* `/api/game/` gives list of games.
+* `/api/game/CS:GO/` gives information of game named CS:GO.
+* `/api/game/CS:GO/map/` gives maps of CS:GO
+* `/api/game/CS:GO/map/1/` gives information of a map in CS:GO (name is not used, because it is not defined unique)
+* `/api/game/CS:GO/ruleset/` gives rulesets of CS:GO
+* `/api/game/CS:GO/ruleset/1/` gives information of a ruleset in CS:GO
+* `/api/map/` can also be used to see all maps for all games 
+* `/api/ruleset/` can be used to see all rulesets for all games
 
-Statelessness: No "next" or "previous" commands. It doesn't matter where the URL is called, the result is always the same regardless of the client if the database itself has not been changed.
+Uniform interface: 
+
+Standard GET, POST, PUT and DELETE are used, no custom controls:
+* If you would like to check what games exists, using GET on `/api/game/` gives you all games.
+* If you like to add a game, using POST on `/api/game/` with a game name in json `{"name":"Chess"}` adds a new game to database.
+* If you want to change the name of the game, using PUT on `/api/game/Chess/` with json `{"name":"Checkers"}` changes the name to "Checkers".
+* If you want to delete the game, using DELETE on `/api/game/Checkers/ `deletes it.
+
+Statelessness: 
+
+No "next" or "previous" commands. It doesn't matter where the URL is called, the result is always the same regardless of the client if the database itself has not been changed.
 
 
 
