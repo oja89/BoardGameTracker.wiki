@@ -152,7 +152,9 @@ In this section it is your responsibility that your API handles requests correct
 </details>
 
 ---
-:pencil2: *Most important part of this section is completing the implementation. Write down here a short reflection on which are the main errors you have solved thanks to the functional tests.*
+:pencil2: 
+Testing was very helpful on finding problems while fixing the files with Pylint.
+We also noticed that our PUT errors had no rollback thanks to failing lots of tests.
 
 ---
 
@@ -311,4 +313,4 @@ Explain your authentication scheme here. Describe the authentication requirement
 |Tests, debugging, error handling|Riina|8h|
 |Fixing issues with routing|Markus|2h|
 |Results routings, wiki update|Markus|2h|
-|Pylint testing, cleaning and documenting|Markus|2h|
+|Pylint testing, cleaning and documenting|Markus|4h|
