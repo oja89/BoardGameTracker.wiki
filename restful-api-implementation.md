@@ -237,7 +237,7 @@ We have converters for almost all resources:
 * GameConverter; "game", uses game name
 * TeamConverter; "team", uses team name
 * RulesetConverter; "ruleset", uses ruleset id
-* MapConverter; "map", uses map id (not name, because we changed name to be not unique so that different games can have same name)
+* MapConverter; "map_", uses map id (not name, because we changed name to be not unique so that different games can have same name), also "map_" instead of "map" because "map" is already used in python.
 
 Results have no converter, but mainly because they are not fully implemented yet.
 
