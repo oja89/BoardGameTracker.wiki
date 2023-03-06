@@ -316,3 +316,4 @@ Explain your authentication scheme here. Describe the authentication requirement
 |Fixing issues with routing|Markus|2h|
 |Results routings, wiki update|Markus|2h|
 |Pylint testing, cleaning and documenting|Markus|4h|
+|Final test updates, pylint for tests|Riina|5h|
