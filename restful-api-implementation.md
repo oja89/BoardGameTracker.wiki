@@ -154,7 +154,9 @@ In this section it is your responsibility that your API handles requests correct
 ---
 :pencil2: 
 Testing was very helpful on finding problems while fixing the files with Pylint.
-We also noticed that our PUT errors had no rollback thanks to failing lots of tests.
+We also noticed that our PUT errors had no rollback thanks to failing lots of tests.'
+We found a small problem from the code given in exercises, `if not request.json` raises error 400 instead of 415.
+After a bit of testing we found that `if not request.mimetype == "application/json"` works correctly and gives 415.
 
 ---
 
