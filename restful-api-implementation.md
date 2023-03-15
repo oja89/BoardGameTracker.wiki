@@ -54,6 +54,12 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 :pencil2: *List your resources here. You can use the table below for listing resources. You can also list unimplemented resources if you think they are worth mentioning*
 
+## RESOURCES TO BE MODIFIED IN DL4:
+Rulesets and maps no longer their own resource, but a part of game.
+(Game -> add ruleset, Game -> edit ruleset etc...)
+PlayerResults and TeamResults no longer their own resource, now a part of match.
+(MatchCollection -> add match should add result rows, Match -> edit results edits them)
+
 |  Resource name       | Resource url                        | Resource description         | Supported Methods    | Implemented |
 |:-------------------: |:-----------------------------------:|:----------------------------:|:--------------------:|:-----------:|
 |PlayerCollection      |`/api/player/`                       |show all players              |GET, POST             |YES          |
@@ -77,7 +83,7 @@ A list of all resourcess. Each resource should include its URL, a short descript
 |PlayerResultItem      |                                     |way to edit result            |GET, PUT, DELETE      |NO           |
 |TeamResultCollection  |`/api/team/<team>/result/`           |all results of a team         |GET                   |YES          |
 |TeamResultCollection  |`/api/match/<match>/teamresult/`     |all teamresults of a match    |GET                   |YES          |
-|Team  ResultItem      |                                     |way to edit result            |GET, PUT, DELETE      |NO           |
+|TeamResultItem        |                                     |way to edit result            |GET, PUT, DELETE      |NO           |
 
 ---
 
