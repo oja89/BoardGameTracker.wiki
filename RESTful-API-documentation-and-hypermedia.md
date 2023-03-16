@@ -125,7 +125,7 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Adding MasonBuilder for first item and solving problems|Markus|4h| 
 |||| 
 |||| 
 |||| 
