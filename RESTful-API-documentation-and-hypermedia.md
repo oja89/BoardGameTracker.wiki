@@ -171,3 +171,5 @@ Many of the custom links are used for that purpose.
 |Diagram update, add connectedness|Markus|3h|
 |Test and update readme|Markus|1h|
 |Wiki update|Markus|1h|
+|Match and other Mason and YAML stuff|Riina|5h|
+|Fix tests|Riina|1h|
