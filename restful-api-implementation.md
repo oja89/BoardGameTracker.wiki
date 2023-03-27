@@ -55,10 +55,8 @@ A list of all resourcess. Each resource should include its URL, a short descript
 :pencil2: *List your resources here. You can use the table below for listing resources. You can also list unimplemented resources if you think they are worth mentioning*
 
 ## RESOURCES TO BE MODIFIED IN DL4:
-Rulesets and maps no longer their own resource, but a part of game.
-(Game -> add ruleset, Game -> edit ruleset etc...)
-PlayerResults and TeamResults no longer their own resource, now a part of match.
-(MatchCollection -> add match should add result rows, Match -> edit results edits them)
+Rulesets and maps no longer have their own route, go through game.
+PlayerResults and TeamResults now a go through a match.
 
 |  Resource name       | Resource url                        | Resource description         | Supported Methods    | Implemented |
 |:-------------------: |:-----------------------------------:|:----------------------------:|:--------------------:|:-----------:|
@@ -68,22 +66,16 @@ PlayerResults and TeamResults no longer their own resource, now a part of match.
 |TeamItem              |`/api/team/<team>/`                  |team info, number of matches  |GET, PUT, DELETE      |YES          |
 |GameCollection        |`/api/game/`                         |all games                     |GET, POST             |YES          |
 |GameItem              |`/api/game/<game>/`                  |game info, show match dates   |GET, PUT, DELETE      |YES          |
-|MapCollection         |`/api/map/`                          |all maps, show info           |GET                   |YES          |
 |MapCollection         |`/api/game/<game>/map/`              |maps of a specific game       |GET, POST             |YES          |
-|MapItem               |`/api/map/<map>/`                    |map info, number of matches   |GET, PUT, DELETE      |YES          |
 |MapItem               |`/api/game/<game>/map/<map>/`        |map info, number of matches   |GET, PUT, DELETE      |YES          |
-|RulesetCollection     |`/api/ruleset/`                      |all rulesets                  |GET                   |YES          |
 |RulesetCollection     |`/api/game/<game>/ruleset/`          |rulesets of a game            |GET, POST             |YES          |
 |RulesetItem           |`/api/game/<game>/ruleset/<ruleset>/`|ruleset info,number of matches|GET, PUT, DELETE      |YES          |
-|RulesetItem           |`/api/ruleset/<ruleset>/`            |ruleset info,number of matches|GET, PUT, DELETE      |YES          |
 |MatchCollection       |`/api/match/`                        |all matches                   |GET, POST             |YES          |
 |MatchItem             |`/api/match/<match_id>/`             |match info, show results      |GET, PUT, DELETE      |YES          |
-|PlayerResultCollection|`/api/player/<player>/result/`       |all results of a player       |GET                   |YES          |
 |PlayerResultCollection|`/api/match/<match>/playerresult/`   |all playerresults of a match  |GET                   |YES          |
-|PlayerResultItem      |`/api/match/<match>/playerresult/<p_res>/`|way to edit result            |GET, PUT, DELETE      |NO           |
-|TeamResultCollection  |`/api/team/<team>/result/`           |all results of a team         |GET                   |YES          |
+|PlayerResultItem      |`/api/match/<match>/playerresult/<p_res>/`|way to edit result            |GET, PUT, DELETE      |YES           |
 |TeamResultCollection  |`/api/match/<match>/teamresult/`     |all teamresults of a match    |GET                   |YES          |
-|TeamResultItem        |`/api/match/<match>/teamresult/<t_res>/`                                   |way to edit result            |GET, PUT, DELETE      |NO           |
+|TeamResultItem        |`/api/match/<match>/teamresult/<t_res>/`                                   |way to edit result            |GET, PUT, DELETE      |YES|
 
 ---
 
