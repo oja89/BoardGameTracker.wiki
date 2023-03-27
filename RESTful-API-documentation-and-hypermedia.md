@@ -129,3 +129,4 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 |Match.py MasonBuilder stuff|Markus|4h| 
 |Started OpenApi for functions|Markus|4h| 
 |Game and Match OpenApi and Yaml|Markus|4h| 
+|Started ruleset and Map|Riina|4h| 
