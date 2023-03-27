@@ -122,35 +122,35 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 
 :pencil2: 
 The mediatype we chose is Mason because it seemed like a good fit for our project.
+
 Standard links:
-self
-profile (pages not done)
-edit
-collection
+* self
+* profile (pages not done)
+* edit
+* collection
 
 Custom links:
-delete : deletes the object using DELETE -method
-all-matches : link to MatchCollection, GET (gets all matches)
-add-match : link to MatchCollection, POST (use JSON to add new match)
-all-players: link to PlayerCollection, GET (gets all players)
-add-player: link to PlayerCollection, POST (use JSON to add new player)
-all-games: link to GameCollection, GET (gets all games)
-add-game: link to GameCollection, POST (use JSON to add new game)
-all-maps: link to MapCollection, GET (gets all maps for a game)
-add-map: link to MapCollection, POST (use JSON to add new map)
-all-rulesets: link to RulesetCollection, GET (gets all rulesets for a game)
-add-ruleset: link to RulesetCollection, POST (use JSON to add new ruleset)
-all-teams: link to TeamCollection, GET (gets all teams)
-add-team: link to TeamCollection, POST (use JSON to add new team)
-go-to-match: link to MatchItem, GET (gets the match, used to get there from match's results)
-go-to-game: link to GameItem, GET (gets the game, used to get there from game's map/ruleset)
-go-to-player: link to PlayerItem, GET (gets the player, used to get there from player_results)
-go-to-team: link to TeamItem, GET (gets the team, used to get there from team_results)
+* delete : deletes the object using DELETE -method
+* all-matches : link to MatchCollection, GET (gets all matches)
+* add-match : link to MatchCollection, POST (use JSON to add new match)
+* all-players: link to PlayerCollection, GET (gets all players)
+* add-player: link to PlayerCollection, POST (use JSON to add new player)
+* all-games: link to GameCollection, GET (gets all games)
+* add-game: link to GameCollection, POST (use JSON to add new game)
+* all-maps: link to MapCollection, GET (gets all maps for a game)
+* add-map: link to MapCollection, POST (use JSON to add new map)
+* all-rulesets: link to RulesetCollection, GET (gets all rulesets for a game)
+* add-ruleset: link to RulesetCollection, POST (use JSON to add new ruleset)
+* all-teams: link to TeamCollection, GET (gets all teams)
+* add-team: link to TeamCollection, POST (use JSON to add new team)
+* go-to-match: link to MatchItem, GET (gets the match, used to get there from match's results)
+* go-to-game: link to GameItem, GET (gets the game, used to get there from game's map/ruleset)
+* go-to-player: link to PlayerItem, GET (gets the player, used to get there from player_results)
+* go-to-team: link to TeamItem, GET (gets the team, used to get there from team_results)
 
 
-
-<be>
 Connectedness is achieved because from every state it is possible to get to any other state. This can be seen from the diagram.
+Many of the custom links are used for that purpose.
 
 
 
@@ -160,8 +160,14 @@ Connectedness is achieved because from every state it is possible to get to any 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Adding MasonBuilder for first item and solving problems|Markus|4h| 
-|Match.py MasonBuilder stuff|Markus|4h| 
+|Match.py MasonBuilder stuff|Markus|4h|
+|First draft of diagram|Markus|1h|
 |Started OpenApi for functions|Markus|4h| 
 |Game and Match OpenApi and Yaml|Markus|4h| 
 |Started Ruleset and Map|Riina|4h|
-|Finish Ruleset, Map and Team|Riina|6h|  
+|Finish Ruleset, Map and Team|Riina|6h|
+|Add result resources (which we were meaning to drop)|Markus|3h|
+|Add Mason and YAML where missing|Markus|3h|
+|Diagram update, add connectedness|Markus|3h|
+|Test and update readme|Markus|1h|
+|Wiki update|Markus|1h|
