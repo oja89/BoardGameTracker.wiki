@@ -63,7 +63,7 @@ Include a state diagram of your application, with all the application states. Ea
 ---
 
 :pencil2: *Draw here your state machine diagram*
-
+![State-machine](https://github.com/oja89/BoardGameTracker/wiki/uploads/state-machine.png)
 ---
 
 ## API Documentation
