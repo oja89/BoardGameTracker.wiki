@@ -117,14 +117,14 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 
 ---
 
-:pencil2: <em>The mediatype we chose is Mason because it seemed like a good fit for our project.
+:pencil2: 
+The mediatype we chose is Mason because it seemed like a good fit for our project.
 Custom links:
 
 
-
+<be>
 Connectedness is achieved because from every state it is possible to get to any other state. This can be seen from the diagram.
 
-</em>
 
 
 ---
