@@ -80,10 +80,10 @@ PlayerResults and TeamResults no longer their own resource, now a part of match.
 |MatchItem             |`/api/match/<match_id>/`             |match info, show results      |GET, PUT, DELETE      |YES          |
 |PlayerResultCollection|`/api/player/<player>/result/`       |all results of a player       |GET                   |YES          |
 |PlayerResultCollection|`/api/match/<match>/playerresult/`   |all playerresults of a match  |GET                   |YES          |
-|PlayerResultItem      |                                     |way to edit result            |GET, PUT, DELETE      |NO           |
+|PlayerResultItem      |`/api/match/<match>/playerresult/<p_res>/`|way to edit result            |GET, PUT, DELETE      |NO           |
 |TeamResultCollection  |`/api/team/<team>/result/`           |all results of a team         |GET                   |YES          |
 |TeamResultCollection  |`/api/match/<match>/teamresult/`     |all teamresults of a match    |GET                   |YES          |
-|TeamResultItem        |                                     |way to edit result            |GET, PUT, DELETE      |NO           |
+|TeamResultItem        |`/api/match/<match>/teamresult/<t_res>/`                                   |way to edit result            |GET, PUT, DELETE      |NO           |
 
 ---
 
