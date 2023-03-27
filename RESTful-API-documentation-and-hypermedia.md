@@ -131,3 +131,8 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 |Game and Match OpenApi and Yaml|Markus|4h| 
 |Started Ruleset and Map|Riina|4h|
 |Finish Ruleset, Map and Team|Riina|6h|  
+|Finish game, match|Markus|4h|
+|Added resources for Player- and TeamResults|Markus|2h|
+|Routes for results|Markus|2h|
+|Diagram update|Markus|1h|
+|Add missing routes between resources|Markus|2h|
