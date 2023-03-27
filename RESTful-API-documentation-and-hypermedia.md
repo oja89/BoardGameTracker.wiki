@@ -63,8 +63,7 @@ Include a state diagram of your application, with all the application states. Ea
 ---
 
 :pencil2: *Draw here your state machine diagram*
-## Diagram presenting the state machine:
-![State-Machine](https://github.com/oja89/BoardGameTracker/wiki/uploads/state-machine.png)
+
 ---
 
 ## API Documentation
@@ -118,7 +117,14 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 
 ---
 
-:pencil2: <em>Write your text here </em>
+:pencil2: <em>The mediatype we chose is Mason because it seemed like a good fit for our project.
+Custom links:
+
+
+
+Connectedness is achieved because from every state it is possible to get to any other state. This can be seen from the diagram.
+
+</em>
 
 
 ---
@@ -132,8 +138,3 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 |Game and Match OpenApi and Yaml|Markus|4h| 
 |Started Ruleset and Map|Riina|4h|
 |Finish Ruleset, Map and Team|Riina|6h|  
-|Finish game, match|Markus|4h|
-|Added resources for Player- and TeamResults|Markus|2h|
-|Routes for results|Markus|2h|
-|Diagram update|Markus|1h|
-|Add missing routes between resources|Markus|2h|
