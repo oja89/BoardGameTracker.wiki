@@ -99,9 +99,10 @@ For all resources you must cover:
 
 
 :pencil2: <em>Put the link to your API documentation here</em>
+Deployed on PythonAnywhere:
+[http://oja89.pythonanywhere.com/apidocs/](http://oja89.pythonanywhere.com/apidocs/)
 
-Runs on Swagger locally:
-
+Backup-link: runs on Swagger locally:
 [http://127.0.0.1:5000/apidocs/](http://127.0.0.1:5000/apidocs/)
 
 ---
@@ -173,3 +174,4 @@ Many of the custom links are used for that purpose.
 |Wiki update|Markus|1h|
 |Match and other Mason and YAML stuff|Riina|5h|
 |Fix tests|Riina|1h|
+|Deploy online|Markus|1h|
