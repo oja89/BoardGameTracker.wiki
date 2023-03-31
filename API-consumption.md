@@ -239,8 +239,9 @@ Provide a diagram that shows how the service communicates with other parts in th
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Telegram Bot starting|Riina|| 
+|Deploy to PythonAnywhere|Markus|3h|
 |API authing added|Markus|6h| 
+|Telegram Bot starting|Riina|| 
 |Telegram Bot - API functions|Markus|6h| 
 |||| 
 |||| 
