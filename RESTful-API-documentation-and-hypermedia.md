@@ -149,6 +149,7 @@ Custom links:
 * get-player: link to PlayerItem, GET (gets the player, used to get there from player_results)
 * get-team: link to TeamItem, GET (gets the team, used to get there from team_results)
 
+* Hotfixed: added BGT:rulesets, BGT:maps for games
 
 Connectedness is achieved because from every state it is possible to get to any other state. This can be seen from the diagram.
 Many of the custom links are used for that purpose.
