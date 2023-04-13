@@ -63,7 +63,6 @@ Include a state diagram of your application, with all the application states. Ea
 ---
 
 :pencil2: *Draw here your state machine diagram*
-## NOTE: getting matches from game, players, teams ... not implemented yet
 ![State-machine](https://github.com/oja89/BoardGameTracker/wiki/uploads/state-machine.png)
 
 
