@@ -144,10 +144,10 @@ Custom links:
 * add-ruleset: link to RulesetCollection, POST (use JSON to add new ruleset)
 * all-teams: link to TeamCollection, GET (gets all teams)
 * add-team: link to TeamCollection, POST (use JSON to add new team)
-* go-to-match: link to MatchItem, GET (gets the match, used to get there from match's results)
-* go-to-game: link to GameItem, GET (gets the game, used to get there from game's map/ruleset)
-* go-to-player: link to PlayerItem, GET (gets the player, used to get there from player_results)
-* go-to-team: link to TeamItem, GET (gets the team, used to get there from team_results)
+* get-match: link to MatchItem, GET (gets the match, used to get there from match's results)
+* get-game: link to GameItem, GET (gets the game, used to get there from game's map/ruleset)
+* get-player: link to PlayerItem, GET (gets the player, used to get there from player_results)
+* get-team: link to TeamItem, GET (gets the team, used to get there from team_results)
 
 
 Connectedness is achieved because from every state it is possible to get to any other state. This can be seen from the diagram.
