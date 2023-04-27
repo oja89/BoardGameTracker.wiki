@@ -244,4 +244,6 @@ Provide a diagram that shows how the service communicates with other parts in th
 |Telegram Bot starting|Riina|| 
 |Telegram Bot - API functions|Markus|6h| 
 |Admin (html + javascript)|Markus|2h| 
-|Pyscript|Markus|6h| 
+|Pyscript|Markus|6h|
+|Pyscript base stuff|Markus|10h|
+|Pyscript buttons and adding missing "self"s etc to API|Markus|10h|
