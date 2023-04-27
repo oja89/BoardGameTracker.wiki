@@ -59,7 +59,16 @@ You must provide a description of the application. You must clarify which are th
 </details>
 
 ---
-:pencil2: *Write here your application description*
+The application is done using PyScript.
+It is a Web client where user can browse the RESTful API more easily by clicking buttons.
+It works for browsing the data, and deleting them (but editing or posting is still not implemented while writing).
+
+There is very little hardcoded stuff, basically it shows all the controls that the response sends. 
+(Except profile, which led to dead end).
+
+It shows all items, and links to them too.
+(At the time of writing it does not use schemas, so no empty fields...)
+
 
 ---
 
