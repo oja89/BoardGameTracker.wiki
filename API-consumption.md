@@ -110,7 +110,9 @@ Draw a diagram of the client layout. Students can use any software they want to 
 
 ---
 
-:pencil2: *Add your diagrams here*
+We decided not to but effort into designing GUI.
+We are using PyScript basic buttons for controls and items.
+Here is a screenshot of the view:
 
 ---
 
@@ -130,7 +132,7 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 ---
 
-:pencil2: *Add your diagrams here*
+Screen transitions follow the hyperlinks on the API, so they match the diagram shown in earlier deadline (hope I can fix that before meeting)
 
 ## Client implementation
 
@@ -162,8 +164,10 @@ Draw the screen workflow of your client (which are the possible screens that you
 </details>
 
 ---
+Code documentation is lacking, almost everything is done ourselves by trial and error.
+Most of the code snippets that we tested at some part were not working for our use.
 
-:pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
+Insert screenshots here:
 
 ---
 
@@ -187,7 +191,7 @@ You must provide a description of the service. You must clarify which are the go
 
 ---
 
-:pencil2: *Write your description here*
+We don't have auxiliary stuff.
 
 ---
 
