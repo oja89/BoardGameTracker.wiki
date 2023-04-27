@@ -69,6 +69,9 @@ There is very little hardcoded stuff, basically it shows all the controls that t
 It shows all items, and links to them too.
 (At the time of writing it does not use schemas, so no empty fields...)
 
+The Client is included in the repo.
+It is running also online (like the whole project) in [http://oja89.pythonanywhere.com/pyscript/](http://oja89.pythonanywhere.com/pyscript/)
+
 
 ---
 
