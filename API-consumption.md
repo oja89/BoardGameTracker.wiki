@@ -115,7 +115,10 @@ Draw a diagram of the client layout. Students can use any software they want to 
 
 We decided not to but effort into designing GUI.
 We are using PyScript basic buttons for controls and items.
-Here is a screenshot of the view:
+Here is couple of screenshots of the view:
+![Entry](https://github.com/oja89/BoardGameTracker/wiki/uploads/screenshots/entry.png)
+![all-matches](https://github.com/oja89/BoardGameTracker/wiki/uploads/screenshots/all-matches.png)
+![first-match](https://github.com/oja89/BoardGameTracker/wiki/uploads/screenshots/first-match.png)
 
 ---
 
@@ -261,5 +264,6 @@ Provide a diagram that shows how the service communicates with other parts in th
 |Telegram Bot - API functions|Markus|6h| 
 |Admin (html + javascript)|Markus|2h| 
 |Pyscript|Markus|6h|
-|Pyscript base stuff|Markus|10h|
-|Pyscript buttons and adding missing "self"s etc to API|Markus|10h|
+|Pyscript base stuff|Markus|8h|
+|Pyscript buttons and adding missing "self"s etc to API|Markus|8h|
+|Wiki stuff|Markus|2h|
