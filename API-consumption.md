@@ -113,14 +113,24 @@ Draw a diagram of the client layout. Students can use any software they want to 
 
 ---
 
-We decided not to but effort into designing GUI.
+We did not do any designing for GUI beforehand.
+
+We decided to place the main controls on top and use buttons inside the contents for travelling to items.
+When looking at a collection, the texts are "normal" but when inside a single item they are in input boxes to allow editing.
+
 We are using PyScript basic buttons for controls and items.
 Here is couple of screenshots of the view:
+
 Entry to site:
+
 ![Entry](https://github.com/oja89/BoardGameTracker/wiki/uploads/screenshots/entry.png)
+
 Showing all matches:
+
 ![all-matches](https://github.com/oja89/BoardGameTracker/wiki/uploads/screenshots/all-matches.png)
+
 Showing one match:
+
 ![first-match](https://github.com/oja89/BoardGameTracker/wiki/uploads/screenshots/first-match.png)
 
 ---
@@ -173,10 +183,11 @@ Screen transitions follow the hyperlinks on the API, so they match the diagram s
 </details>
 
 ---
-Code documentation is lacking, almost everything is done ourselves by trial and error.
+Code documentation of client (pyscript) is lacking.
+Everything that exists there now is done by ourselves (lots of trial and error).
 Most of the code snippets that we tested at some part were not working for our use.
 
-Insert screenshots here:
+Code in the main parts are mainly commented...
 
 ---
 
