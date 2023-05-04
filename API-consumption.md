@@ -116,8 +116,11 @@ Draw a diagram of the client layout. Students can use any software they want to 
 We decided not to but effort into designing GUI.
 We are using PyScript basic buttons for controls and items.
 Here is couple of screenshots of the view:
+Entry to site:
 ![Entry](https://github.com/oja89/BoardGameTracker/wiki/uploads/screenshots/entry.png)
+Showing all matches:
 ![all-matches](https://github.com/oja89/BoardGameTracker/wiki/uploads/screenshots/all-matches.png)
+Showing one match:
 ![first-match](https://github.com/oja89/BoardGameTracker/wiki/uploads/screenshots/first-match.png)
 
 ---
