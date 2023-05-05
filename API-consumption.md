@@ -91,8 +91,11 @@ Provide a use case diagram of your application. For each case, specify which is 
 
 ---
 
+The client SHOULD use all the resources, however POST and PUT are not currently implemented completely.
+Authorization of the client is also not still implemented, but luckily there are still resources that don't need authing.
 
-:pencil2: *Draw your diagram here including a discussion of use cases*
+![use-cases](https://github.com/oja89/BoardGameTracker/wiki/uploads/use-case-diagram.drawio.png)
+
 
 ---
 
