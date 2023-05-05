@@ -96,6 +96,26 @@ Authorization of the client is also not still implemented, but luckily there are
 
 ![use-cases](https://github.com/oja89/BoardGameTracker/wiki/uploads/use-case-diagram.drawio.png)
 
+Recap from DL3:
+|  Resource name       | Resource url                        | Resource description         | Supported Methods    | Client implementation |
+|:-------------------: |:-----------------------------------:|:----------------------------:|:--------------------:|:-----------:|
+|PlayerCollection      |`/api/player/`                       |show all players              |GET, POST             |GET         |
+|PlayerItem            |`/api/player/<player>/`              |player info, number of matches|GET, PUT, DELETE      |GET, DELETE         |
+|TeamCollection        |`/api/team/`                         |all teams                     |GET, POST             |GET         |
+|TeamItem              |`/api/team/<team>/`                  |team info, number of matches  |GET, PUT, DELETE      |GET, DELETE         |
+|GameCollection        |`/api/game/`                         |all games                     |GET, POST             |GET         |
+|GameItem              |`/api/game/<game>/`                  |game info, show match dates   |GET, PUT, DELETE      |GET, DELETE         |
+|MapCollection         |`/api/game/<game>/map/`              |maps of a specific game       |GET, POST             |GET         |
+|MapItem               |`/api/game/<game>/map/<map>/`        |map info, number of matches   |GET, PUT, DELETE      |GET, DELETE         |
+|RulesetCollection     |`/api/game/<game>/ruleset/`          |rulesets of a game            |GET, POST             |GET         |
+|RulesetItem           |`/api/game/<game>/ruleset/<ruleset>/`|ruleset info,number of matches|GET, PUT, DELETE      |GET, DELETE         |
+|MatchCollection       |`/api/match/`                        |all matches                   |GET, POST             |GET         |
+|MatchItem             |`/api/match/<match_id>/`             |match info, show results      |GET, PUT, DELETE      |GET, DELETE         |
+|PlayerResultCollection|`/api/match/<match>/playerresult/`   |all playerresults of a match  |GET                   |GET         |
+|PlayerResultItem      |`/api/match/<match>/playerresult/<p_res>/`|way to edit result            |GET, PUT, DELETE      |GET         |
+|TeamResultCollection  |`/api/match/<match>/teamresult/`     |all teamresults of a match    |GET                   |GET         |
+|TeamResultItem        |`/api/match/<match>/teamresult/<t_res>/`|way to edit result            |GET, PUT, DELETE      |GET         |
+
 
 ---
 
