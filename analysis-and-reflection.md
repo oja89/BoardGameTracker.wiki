@@ -52,10 +52,13 @@ Explain how you would improve your RESTful API and your client application. Try 
 </details>
 
 ---
+Maybe using some new framework instead of PyScript would make the GUI nicer and lighter.
 
+POSTs and PUTs should be implemented in some way.
 
+Authentication of user should be implemented to the client, maybe some login screen to input the API-key would work.
 
-:pencil2: *Write here your text*
+Statistics are completely missing (graphs etc.) so they could be implemented to this client or done using some other.
 
 ---
 
@@ -74,8 +77,16 @@ Discuss in this section the things that you would have done differently if you s
 
 ---
 
+Good thing was that the idea was something that could have become something useful for us.
+Bad thing was that the idea was a bit large for a group of two people.
 
-:pencil2: *Write here your text*
+Maybe a bit smaller concept with less resources but more complex schemas instead would have been better.
+It is hard to come up with a good idea.
+
+Client could have been done in many different ways. We started 3 clients; admin page (with HTML and JavaScript), Telegram-bot (with Python) and the web GUI (using Python and HTML).
+
+The admin page and PyScript stuff were mostly meant to be test-stuff for Telegram bot.
+However as the assessment criteria needed GUI and we were not sure if TG-bot would be sufficient, we decided to just implement the PyScript client.
 ---
 
 
@@ -95,7 +106,16 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-:pencil2: *Write here your text*
+Main difficulty was the idea for project. It was not our first time for this course, and if the idea is not good enough it is quite easy to just give up at some part and decide to start again with a new project next year.
+
+There was a lot to do for 2 people, but on the other hand there was lots of similar stuff in our resources so lots of stuff was just copy-pasting to different resources.
+
+Trying to keep the testing scripts up-to-date with the code was hard.
+
+One interesting thing was deploying the project to Python-Anywhere. The first deployment took long, and we uploaded the files one by one.
+When updating it we noticed that we can just use git pull on the site and use nano or vim to change the couple of URLs to get it running.
+
+
 
 ---
 
@@ -115,13 +135,20 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+The documentation part was now a bit easier than with apiary, that was good.
+The exercises had been slighty improved, very good.
+Discord server was a very good addition.
+
+Improvements:
+It is still too easy to get stuck on the project idea.
+The requirements for resources and clients should be clearer and given earlier to allow better planning of the idea.
+
 ---
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Wiki stuff|Markus|1h| 
 |||| 
 |||| 
 |||| 
