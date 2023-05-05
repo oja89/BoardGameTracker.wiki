@@ -87,6 +87,7 @@ Client could have been done in many different ways. We started 3 clients; admin 
 
 The admin page and PyScript stuff were mostly meant to be test-stuff for Telegram bot.
 However as the assessment criteria needed GUI and we were not sure if TG-bot would be sufficient, we decided to just implement the PyScript client.
+
 ---
 
 
