@@ -104,7 +104,7 @@ Recap from DL3:
 |TeamCollection        |`/api/team/`                         |all teams                     |GET, POST             |GET         |
 |TeamItem              |`/api/team/<team>/`                  |team info, number of matches  |GET, PUT, DELETE      |GET, DELETE         |
 |GameCollection        |`/api/game/`                         |all games                     |GET, POST             |GET         |
-|GameItem              |`/api/game/<game>/`                  |game info, show match dates   |GET, PUT, DELETE      |GET, DELETE         |
+|GameItem              |`/api/game/<game>/`                  |game info, show match dates   |GET, PUT, DELETE      |GET, (auth, so no delete)         |
 |MapCollection         |`/api/game/<game>/map/`              |maps of a specific game       |GET, POST             |GET         |
 |MapItem               |`/api/game/<game>/map/<map>/`        |map info, number of matches   |GET, PUT, DELETE      |GET, DELETE         |
 |RulesetCollection     |`/api/game/<game>/ruleset/`          |rulesets of a game            |GET, POST             |GET         |
