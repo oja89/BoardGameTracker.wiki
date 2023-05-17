@@ -60,6 +60,8 @@ Authentication of user should be implemented to the client, maybe some login scr
 
 Statistics are completely missing (graphs etc.) so they could be implemented to this client or done using some other.
 
+Telegram bot could be finalized.
+
 ---
 
 ## Lessons learnt
@@ -150,7 +152,7 @@ The requirements for resources and clients should be clearer and given earlier t
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Wiki stuff|Markus|1h| 
-|||| 
+|Wiki|Riina|1h| 
 |||| 
 |||| 
 |||| 
