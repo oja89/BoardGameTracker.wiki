@@ -297,7 +297,7 @@ Provide a diagram that shows how the service communicates with other parts in th
 |:------: |:----------:|:----------------:|
 |Deploy to PythonAnywhere|Markus|3h|
 |API authing added|Markus|6h| 
-|Telegram Bot starting|Riina|| 
+|Telegram Bot starting|Riina|10h| 
 |Telegram Bot - API functions|Markus|6h| 
 |Admin (html + javascript)|Markus|2h| 
 |Pyscript|Markus|6h|
